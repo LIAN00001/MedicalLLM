@@ -1,0 +1,37 @@
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# External weights, benchmark downloads, and generated run outputs
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+/models/
+/datasets/
+/benchmarks/
+/results/
+/outputs/
+/runs/
+/work/
+/06_Analysis/data/final_scores.jsonl
