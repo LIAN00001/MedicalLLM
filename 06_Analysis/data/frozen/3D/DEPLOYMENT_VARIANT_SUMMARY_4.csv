@@ -1,0 +1,5 @@
+variant,grid_source,scenarios,feasible_scenarios,infeasible_scenarios,unique_nonempty_feasible_sets,selection_changed,family_changed,precision_changed,positive_gain_scenarios,mean_gain_pp,median_gain_pp,maximum_gain_pp,unique_feasible_set_mean_gain_pp,unique_feasible_set_selection_changes,prospective_validation
+recovery_inclusive,NEW_EXPLORATORY_50_BUDGET_GRID,50,50,0,26,38,11,34,38,3.254587046846855,1.8924045960545932,10.127586084517105,3.7159642546395206,20,False
+g05_native_only,NEW_EXPLORATORY_50_BUDGET_GRID,50,50,0,26,38,11,34,38,3.266370184344279,1.9569582963225827,10.127586084517105,3.733658465190875,20,False
+g05_historical_recovery,NEW_EXPLORATORY_50_BUDGET_GRID,50,50,0,26,38,11,34,38,3.254587046846855,1.8924045960545932,10.127586084517105,3.7159642546395206,20,False
+g04_targeted_protocol_zero,NEW_EXPLORATORY_50_BUDGET_GRID,50,50,0,26,38,11,34,38,3.254587046846855,1.8924045960545932,10.127586084517105,3.7159642546395206,20,False

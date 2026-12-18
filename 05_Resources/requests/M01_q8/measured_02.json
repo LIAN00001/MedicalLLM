@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 0.7191,
+  "prompt_tokens": 55,
+  "completion_tokens": 207,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Heart rate and stroke volume are the primary physiological mechanisms regulating blood pressure.\n- Heart rate is controlled by the autonomic nervous system, which regulates the heart rate through the sinoatrial node.\n- Stroke volume is determined by the amount of blood pumped by the heart.\n- Blood pressure is regulated by the balance between these two factors, with the heart rate and stroke volume being the main determinants.\n- The autonomic nervous system also influences blood pressure through the release of hormones and neurotransmitters, such as norepinephrine and epinephrine, which can increase blood pressure.\n- The renin-angiotensin-aldosterone system is another important mechanism that regulates blood pressure by controlling the amount of sodium and water in the body.\n- The renin-angiotensin-aldosterone system is activated by the kidneys, which release renin into the bloodstream, which in turn activates the angiotensin-converting enzyme (ACE) and angiotensin II, which can increase blood pressure."
+        }
+      }
+    ],
+    "created": 1794569768,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 207,
+      "prompt_tokens": 55,
+      "total_tokens": 262,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      }
+    },
+    "id": "chatcmpl-MhAsvYo2aodx6exNnfa67Ept7Gbxvzli",
+    "timings": {
+      "cache_n": 41,
+      "prompt_n": 14,
+      "prompt_ms": 6.902,
+      "prompt_per_token_ms": 0.493,
+      "prompt_per_second": 2028.3975659229209,
+      "predicted_n": 207,
+      "predicted_ms": 705.812,
+      "predicted_per_token_ms": 3.426271844660194,
+      "predicted_per_second": 291.86242228808806
+    }
+  }
+}

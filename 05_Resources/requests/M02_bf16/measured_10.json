@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 10,
+  "request_id": "MED_RESOURCE_10",
+  "seconds": 3.6352,
+  "prompt_tokens": 69,
+  "completion_tokens": 171,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe how prevalence influences the positive predictive value of a diagnostic test."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Prevalence is the proportion of individuals in a population who have a specific condition or disease.\n2. The positive predictive value (PPV) of a diagnostic test is the probability that a person with a positive test result actually has the condition.\n3. In a population with a high prevalence of a condition, the PPV of a diagnostic test is likely to be high, meaning that a positive test result is more likely to indicate that the person has the condition.\n4. Conversely, in a population with a low prevalence of a condition, the PPV of a diagnostic test is likely to be low, meaning that a positive test result may not necessarily indicate that the person has the condition. This is because there are fewer people with the condition in the population, so a positive test result may be due to false positives rather than true positives."
+        }
+      }
+    ],
+    "created": 1794569926,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 69,
+      "total_tokens": 240,
+      "prompt_tokens_details": {
+        "cached_tokens": 43
+      }
+    },
+    "id": "chatcmpl-1PB5CN6aK9XekBroQF6XHq089BfZvrqW",
+    "timings": {
+      "cache_n": 43,
+      "prompt_n": 26,
+      "prompt_ms": 26.424,
+      "prompt_per_token_ms": 1.0163076923076924,
+      "prompt_per_second": 983.9539812291855,
+      "predicted_n": 171,
+      "predicted_ms": 3583.83,
+      "predicted_per_token_ms": 21.08135294117647,
+      "predicted_per_second": 47.4352857138871
+    }
+  }
+}

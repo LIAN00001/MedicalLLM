@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 3,
+  "request_id": "MED_RESOURCE_03",
+  "seconds": 1.0635,
+  "prompt_tokens": 62,
+  "completion_tokens": 165,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/下载/quant_med_llm/models/M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-no-mtp-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the difference between sensitivity and specificity in diagnostic testing."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- **Sensitivity** measures the ability of a diagnostic test to correctly identify patients who have the disease (true positive rate). A highly sensitive test minimizes false negatives, making it ideal for ruling out a condition.\n- **Specificity** measures the ability of a test to correctly identify patients who do not have the disease (true negative rate). A highly specific test minimizes false positives, making it ideal for confirming a diagnosis.\n- In clinical practice, a test with high sensitivity is often used as a screening tool to catch all potential cases, while a test with high specificity is used to confirm the diagnosis and avoid unnecessary treatment.\n- The balance between sensitivity and specificity depends on the clinical context; increasing one often decreases the other, and the optimal choice depends on the consequences of false positives versus false negatives."
+        }
+      }
+    ],
+    "created": 1794570065,
+    "model": "/home/admin01/下载/quant_med_llm/models/M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-no-mtp-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 165,
+      "prompt_tokens": 62,
+      "total_tokens": 227,
+      "prompt_tokens_details": {
+        "cached_tokens": 58
+      }
+    },
+    "id": "chatcmpl-OtUmPcTnCLLDOmkpluvj9omUFtUP5yxT",
+    "timings": {
+      "cache_n": 58,
+      "prompt_n": 4,
+      "prompt_ms": 58.982,
+      "prompt_per_token_ms": 14.7455,
+      "prompt_per_second": 67.81730019327931,
+      "predicted_n": 165,
+      "predicted_ms": 908.712,
+      "predicted_per_token_ms": 5.540926829268293,
+      "predicted_per_second": 180.47522207255983
+    }
+  }
+}

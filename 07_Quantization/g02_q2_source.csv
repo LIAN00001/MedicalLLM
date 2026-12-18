@@ -1,0 +1,2 @@
+﻿configuration,supplied_sha256,reference_file,reference_sha256,comparison,download_history,quantizer_log_link
+G02/q2,d68ac41701708ea3d2ae86782512dbdda66feaeb396a170a53554724848141bf,https://huggingface.co/second-state/Llama-3-8B-Instruct-GGUF/blob/5a9ab509af7d20ed58ab18f65933e77e39cf2501/Meta-Llama-3-8B-Instruct-Q2_K.gguf,d68ac41701708ea3d2ae86782512dbdda66feaeb396a170a53554724848141bf,SHA256_MATCH,UNCONFIRMED,UNCONFIRMED

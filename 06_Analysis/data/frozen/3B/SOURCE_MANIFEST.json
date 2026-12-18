@@ -1,0 +1,47 @@
+{
+  "input_sha256": {
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/MANIFEST.json": "0eea0443b4c2837adcd6b9839e142b0532e8d704d561e5a351d5a8382f8b754d",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/run.py": "cd3b1e03d8819177e903660300a9f5ae7c99de667a89f87dfd5d3bfcedbd70be",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/run_r1.py": "76128c408eaf7f1ef37fc9c20e495241e5dfbadc73c0290a3153f570eaa09cb9",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/BENCHMARK_SCORES_200.csv": "d3a645b119cebb7942e81828fa264b978b8a86437036a2ee6bf05f2839eadaaf",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/PAIRED_STATISTICS_150.csv": "3ba79a0aeeca1d79623ea1e6955c7f8fed83efd9c0a8a4afc4866ce6d32c4886",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/MODEL_MACRO_SCORES_40.csv": "18ba0af8018ed2d6cd96477a83e272d66afa1895fd04461a6c4098d495537199",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/PRECISION_SUMMARY_4.csv": "88e5210cd6bd271b225dd0957adfe247d6893d6befb9922e6e8d2c7856c74022",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/PROTOCOL_SENSITIVITY_PAIRS_150.csv": "18cb9256609ee10de9a586bb154a417ccd60ce19981ce5d0a491de1c564b51af",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/PROTOCOL_SENSITIVITY_SUMMARY.csv": "b47d4e860b0aa28664e334d4f1d4300d78730b801e681c4f28b04206c4e8b649",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/FIX_3A_STATISTICS_V1/SUMMARY.json": "061b17cc1c5c638cc0559c7d7d0b53163ba72041088ffca34c4828c5713f5549"
+  },
+  "output_sha256": {
+    "MATCHED_MODEL_COMPARISONS_120.csv": "6cac5723f47d6d18ee5759e1dd55d2b870de168920c383d3698e1f415b92db5a",
+    "ALL_PROTOCOL_VARIANT_COMPARISONS_480.csv": "321e0d893adcb41e1d34c51c86006883ea56ffdb355ba39427d03c1f5abf15e3",
+    "GENERAL_MEDICAL_GROUP_SUMMARY_60.csv": "ccd41a2fa3c3cb84ff5fac3312d89dfcd43857b6f5217ee391605c2e047a80ce",
+    "MACRO_PAIRED_EXPLORATORY_TESTS_10.csv": "d344234005499b4ab5438be587a2f120ac152371241a018670047c3cbf1ba9da",
+    "GROUP_PROTOCOL_SENSITIVITY_40.csv": "784e1ff34c225247322c216c2aef843c0cf8bf78f92bad84122de75e9d81bf6a",
+    "LEAVE_ONE_PAIR_OUT_50.csv": "b4118b17e6e94b6f75bdfa7d45f2b703cb5f1ee25a79081d07750898a91a0569",
+    "FIGURE2_A_ABSOLUTE_MACRO.csv": "ad2022ac2843002e42992eda0d063824430cea290d392735b65a26f1bfd7f2f6",
+    "FIGURE2_B_RETENTION_TRAJECTORIES.csv": "ca1e96c9f30c34ee67171a31212aa442caabd0d90c14e171f88a71d388b45899",
+    "FIGURE2_C_RETENTION_DIFFERENCES.csv": "7d89bdbba5a4cf581b8986572bdd7fb776c5e3f809c3ef8867a25508decde15e",
+    "run.py": "7299e2ca062335c01df0f5432310a00edd950c8740d8ea307ec23f925ff6a8c8",
+    "SUMMARY.json": "a7bddaad8b3f3e8a407072aaebf1723aa545cc08845e38404003717721ab9419"
+  },
+  "summary": {
+    "matched_pairs": 5,
+    "model_configs": 40,
+    "primary_rows": 120,
+    "variant_rows": 480,
+    "group_summary_rows": 60,
+    "macro_exploratory_tests": 10,
+    "bootstrap_draws": 10000,
+    "random_seed": 42,
+    "statistical_unit": "SIZE_MATCHED_MODEL_PAIR",
+    "exact_sign_flip": true,
+    "model_pairs_randomly_sampled": false,
+    "parameter_size_matching_approximate": true,
+    "causal_effect_of_medical_specialization_identified": false,
+    "undefined_retention_policy": "COMPLETE_MATCHED_PAIRS_ONLY",
+    "global_score_policy_approved": false,
+    "canonical_modified": false,
+    "authority_modified": false,
+    "activated": false
+  }
+}

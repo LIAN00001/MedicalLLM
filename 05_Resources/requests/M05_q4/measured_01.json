@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 1.0179,
+  "prompt_tokens": 65,
+  "completion_tokens": 151,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- HbA1c measures the percentage of hemoglobin that has been glycated, reflecting average blood glucose levels over the past 2 to 3 months.\n- Glucose in the bloodstream binds to hemoglobin in red blood cells through a non-enzymatic process; the higher the glucose, the more hemoglobin becomes glycated.\n- Since red blood cells have a lifespan of approximately 120 days, HbA1c provides a stable, long-term view of glycemic control, unlike daily glucose readings.\n- Clinically, HbA1c is used to diagnose diabetes and assess treatment efficacy, with values ≥6.5% indicating diabetes and target ranges typically below 7% for most patients."
+        }
+      }
+    ],
+    "created": 1794570073,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 151,
+      "prompt_tokens": 65,
+      "total_tokens": 216,
+      "prompt_tokens_details": {
+        "cached_tokens": 61
+      }
+    },
+    "id": "chatcmpl-NuhVqLrzm6UovKi5gjyd0FYLnVSjDn8P",
+    "timings": {
+      "cache_n": 61,
+      "prompt_n": 4,
+      "prompt_ms": 51.758,
+      "prompt_per_token_ms": 12.9395,
+      "prompt_per_second": 77.28273890026662,
+      "predicted_n": 151,
+      "predicted_ms": 881.273,
+      "predicted_per_token_ms": 5.8751533333333334,
+      "predicted_per_second": 170.2083236409149
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 0.9603,
+  "prompt_tokens": 60,
+  "completion_tokens": 137,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- The **cardiac output** (heart rate × stroke volume) directly determines blood pressure; increased cardiac output raises pressure, while decreased output lowers it.\n- **Peripheral vascular resistance** (arteriolar tone) regulates pressure by altering vessel diameter; vasoconstriction increases resistance and pressure, while vasodilation decreases them.\n- The **renin-angiotensin-aldosterone system (RAAS)** maintains long-term blood pressure by regulating sodium retention, fluid volume, and systemic vasoconstriction.\n- **Baroreceptor reflexes** provide rapid short-term regulation by detecting pressure changes and adjusting heart rate and vascular tone via the autonomic nervous system."
+        }
+      }
+    ],
+    "created": 1794570074,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 137,
+      "prompt_tokens": 60,
+      "total_tokens": 197,
+      "prompt_tokens_details": {
+        "cached_tokens": 56
+      }
+    },
+    "id": "chatcmpl-6B78olDkLENkyyesie7YzOJTe9frqDEi",
+    "timings": {
+      "cache_n": 56,
+      "prompt_n": 4,
+      "prompt_ms": 60.637,
+      "prompt_per_token_ms": 15.15925,
+      "prompt_per_second": 65.96632419150023,
+      "predicted_n": 137,
+      "predicted_ms": 799.673,
+      "predicted_per_token_ms": 5.879948529411765,
+      "predicted_per_second": 170.0695159146301
+    }
+  }
+}

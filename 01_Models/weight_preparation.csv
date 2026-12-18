@@ -1,0 +1,41 @@
+﻿config,model,timing_artifact,matched_name,weight_basis,method_or_label,bits,group_size,sym,desc_act,quantization_input,threads,evidence
+G01/f16,Qwen2-VL-2B-Instruct,bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf,,USER_SUPPLIED,f16,,,,,,,Preparation origin unverified
+G01/q2,Qwen2-VL-2B-Instruct,bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+G01/q4,Qwen2-VL-2B-Instruct,bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+G01/q8,Qwen2-VL-2B-Instruct,bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+G02/bf16,Meta-Llama-3-8B-Instruct,models/G02_Meta-Llama-3-8B-Instruct/bf16,,USER_SUPPLIED,,,,,,,,Preparation origin unverified
+G02/q2,Meta-Llama-3-8B-Instruct,G02_Meta-Llama-3-8B-Instruct/q2/Meta-Llama-3-8B-Instruct-Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Logged output vs supplied: UNAVAILABLE
+G02/q4,Meta-Llama-3-8B-Instruct,models/G02_Meta-Llama-3-8B-Instruct/q4,,USER_SUPPLIED,GPTQ,4,128,True,False,,,See gptq_settings.json. Execution script not authenticated.
+G02/q8,Meta-Llama-3-8B-Instruct,models/G02_Meta-Llama-3-8B-Instruct/q8,,USER_SUPPLIED,GPTQ,8,128,True,False,,,See gptq_settings.json. Execution script not authenticated.
+G03/bf16,Gemma-3-27B-Instruct,models/G03_Gemma-3-27B-Instruct/bf16,,USER_SUPPLIED,,,,,,,,Preparation origin unverified
+G03/q2,Gemma-3-27B-Instruct,G03_Gemma-3-27B-Instruct/q2/google_gemma-3-27b-it-Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+G03/q4,Gemma-3-27B-Instruct,models/G03_Gemma-3-27B-Instruct/q4,,USER_SUPPLIED,compressed-tensors,,,,,,,Format verified. Recipe unconfirmed.
+G03/q8,Gemma-3-27B-Instruct,models/G03_Gemma-3-27B-Instruct/q8,,USER_SUPPLIED,compressed-tensors,,,,,,,Format verified. Recipe unconfirmed.
+G04/bf16,Nemotron-3-Nano-30B-A3B,G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-bf16/nvidia_Nemotron-3-Nano-30B-A3B-bf16-00001-of-00002.gguf,,USER_SUPPLIED,bf16,,,,,,,Preparation origin unverified
+G04/q2,Nemotron-3-Nano-30B-A3B,quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+G04/q4,Nemotron-3-Nano-30B-A3B,lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF/NVIDIA-Nemotron-3-Nano-30B-A3B-Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+G04/q8,Nemotron-3-Nano-30B-A3B,quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+G05/bf16,Qwen3.6-35B-A3B,Qwen3.6-35B-A3B-GGUF/BF16/Qwen3.6-35B-A3B-BF16-00001-of-00002.gguf,,USER_SUPPLIED,BF16,,,,,,,Preparation origin unverified
+G05/q2,Qwen3.6-35B-A3B,unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf,,USER_SUPPLIED,UD-Q2_K_XL,,,,,,,Preparation origin unverified
+G05/q4,Qwen3.6-35B-A3B,unsloth/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-UD-Q4_K_M.gguf,,USER_SUPPLIED,UD-Q4_K_M,,,,,,,Preparation origin unverified
+G05/q8,Qwen3.6-35B-A3B,lmstudio-community/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+M01/f16,MedVLM-R1-2B,mradermacher/MedVLM-R1-GGUF/MedVLM-R1.f16.gguf,,USER_SUPPLIED,f16,,,,,,,Preparation origin unverified
+M01/q2,MedVLM-R1-2B,mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+M01/q4,MedVLM-R1-2B,mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+M01/q8,MedVLM-R1-2B,mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+M02/bf16,Llama-3-Physician-8B-Instruct,mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf,,USER_SUPPLIED,f16,,,,,,,BF16 configuration label. Timing filename indicates F16.
+M02/q2,Llama-3-Physician-8B-Instruct,M02_Llama-3-Physician-8B-Instruct/q2/Llama-3-Physician-8B-Instruct.Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+M02/q4,Llama-3-Physician-8B-Instruct,mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+M02/q8,Llama-3-Physician-8B-Instruct,mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+M03/bf16,MedGemma-3-27B-Instruct,models/M03_MedGemma-3-27B-Instruct/bf16,,USER_SUPPLIED,,,,,,,,Preparation origin unverified
+M03/q2,MedGemma-3-27B-Instruct,BACKEND_UNIFICATION_V1/M03_MULTIMODAL_Q4_Q2_REPLACEMENT/medgemma-27b-it.Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+M03/q4,MedGemma-3-27B-Instruct,BACKEND_UNIFICATION_V1/M03_MULTIMODAL_Q4_Q2_REPLACEMENT/medgemma-27b-it.Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+M03/q8,MedGemma-3-27B-Instruct,models/M03_MedGemma-3-27B-Instruct/q8,,USER_SUPPLIED,compressed-tensors,,,,,,,Format verified. Recipe unconfirmed.
+M04/bf16,MedResearcher-R1-32B,M04_MedResearcher-R1-32B/bf16/MedResearcher-R1-32B-BF16.gguf,,USER_SUPPLIED,BF16,,,,,,,No confirmed successful conversion output
+M04/q2,MedResearcher-R1-32B,mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q2_K.gguf,,USER_SUPPLIED,Q2_K,,,,,,,Preparation origin unverified
+M04/q4,MedResearcher-R1-32B,mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q4_K_M.gguf,,USER_SUPPLIED,Q4_K_M,,,,,,,Preparation origin unverified
+M04/q8,MedResearcher-R1-32B,mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf,,USER_SUPPLIED,Q8_0,,,,,,,Preparation origin unverified
+M05/bf16,ClinSeek-35B-A3B,M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-BF16.gguf,,USER_SUPPLIED,BF16,,,,,,,Reference path distinct from no-mtp quantization input
+M05/q2,ClinSeek-35B-A3B,M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-no-mtp-Q2_K.gguf,ClinSeek-35B-A3B-no-mtp-Q2_K.gguf,USER_SUPPLIED,Q2_K,,,,,ClinSeek-35B-A3B-BF16-no-mtp.gguf,40,Supplied llama-quantize log. Matched current timing file.
+M05/q4,ClinSeek-35B-A3B,UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf,ClinSeek-35B-A3B-no-mtp-Q4_K_M.gguf,USER_SUPPLIED,Q4_K_M,,,,,ClinSeek-35B-A3B-BF16-no-mtp.gguf,40,Supplied llama-quantize log. Matched current timing file.
+M05/q8,ClinSeek-35B-A3B,UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf,ClinSeek-35B-A3B-no-mtp-Q8_0.gguf,USER_SUPPLIED,Q8_0,,,,,ClinSeek-35B-A3B-BF16-no-mtp.gguf,40,Supplied llama-quantize log. Matched current timing file.

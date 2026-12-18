@@ -1,0 +1,24 @@
+{
+  "source_manifest_sha256": "1a2b4ca9aa0049f3c1a85ea18fa2a91619ab09f82a7d30f4b3ff66a9c681a328",
+  "classification": {
+    "UNKNOWN": "NATIVE_ASSUMED",
+    "NATIVE": "NATIVE_DECLARED",
+    "OFF": "OFF_DECLARED"
+  },
+  "native_declared": 28225,
+  "native_assumed": 229184,
+  "native_analysis_total": 257409,
+  "off_declared": 3551,
+  "total_records": 260960,
+  "unknown_as_native_user_approved": true,
+  "original_evidence_preserved": true,
+  "native_means_forced_reasoning_on": false,
+  "historical_effective_mode_independently_verified": false,
+  "score_modified": false,
+  "canonical_modified": false,
+  "authority_modified": false,
+  "global_score_policy_approved": false,
+  "output_sha256": {
+    "FINAL_REASONING_ANALYSIS_CELLS_200.csv": "23000b8e9c474d31fd8891fe8db5b2d9f1056ab5b067308b4aaf01f3508f207e"
+  }
+}

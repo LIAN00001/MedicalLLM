@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 9,
+  "request_id": "MED_RESOURCE_09",
+  "seconds": 2.9842,
+  "prompt_tokens": 78,
+  "completion_tokens": 141,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the rationale for antimicrobial stewardship in hospitals."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Antimicrobial stewardship programs are essential to prevent the emergence and spread of antibiotic-resistant bacteria, which can lead to treatment failures and increased morbidity and mortality.\n- These programs help optimize antimicrobial use by ensuring the right drug is prescribed at the right dose, for the right duration, and via the right route, reducing unnecessary antibiotic exposure and minimizing adverse drug events.\n- By promoting judicious antimicrobial use, stewardship initiatives reduce healthcare costs associated with prolonged hospital stays, additional treatments, and the need for more expensive antibiotics.\n- Antimicrobial stewardship also enhances patient safety by reducing the risk of Clostridioides difficile infection and other adverse events associated with broad-spectrum antibiotic use."
+        }
+      }
+    ],
+    "created": 1794569972,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 141,
+      "prompt_tokens": 78,
+      "total_tokens": 219,
+      "prompt_tokens_details": {
+        "cached_tokens": 63
+      }
+    },
+    "id": "chatcmpl-9y0j5OPY0fkdNLRPxa8yzOJxrVaE1bru",
+    "timings": {
+      "cache_n": 63,
+      "prompt_n": 15,
+      "prompt_ms": 36.129,
+      "prompt_per_token_ms": 2.4086,
+      "prompt_per_second": 415.1789421240555,
+      "predicted_n": 141,
+      "predicted_ms": 2901.865,
+      "predicted_per_token_ms": 20.727607142857142,
+      "predicted_per_second": 48.24483564879827
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 7,
+  "request_id": "MED_RESOURCE_07",
+  "seconds": 3.041,
+  "prompt_tokens": 64,
+  "completion_tokens": 142,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how vaccination generates adaptive immune memory."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Vaccination involves the introduction of a weakened or dead form of a pathogen into the body.\n2. This triggers the innate immune response, which includes activation of immune cells like macrophages and dendritic cells.\n3. These immune cells then present the antigens from the vaccine to T cells, which are crucial in generating adaptive immune memory.\n4. The T cells proliferate and differentiate into effector cells and memory cells. Effector cells fight the infection, while memory cells remain in the body and remember the specific pathogen, allowing for a faster and stronger response if the same pathogen is encountered again. This is known as adaptive immune memory. <|im_end|>\n\n\n### Response:"
+        }
+      }
+    ],
+    "created": 1794569912,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 142,
+      "prompt_tokens": 64,
+      "total_tokens": 206,
+      "prompt_tokens_details": {
+        "cached_tokens": 43
+      }
+    },
+    "id": "chatcmpl-6ca1byg4WP9lvBxOdxxKDnhZpk0IV7Bx",
+    "timings": {
+      "cache_n": 43,
+      "prompt_n": 21,
+      "prompt_ms": 26.337,
+      "prompt_per_token_ms": 1.2541428571428572,
+      "prompt_per_second": 797.3573299920265,
+      "predicted_n": 142,
+      "predicted_ms": 2975.806,
+      "predicted_per_token_ms": 21.105007092198584,
+      "predicted_per_second": 47.38212101192081
+    }
+  }
+}

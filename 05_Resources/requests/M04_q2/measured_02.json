@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 2.7754,
+  "prompt_tokens": 76,
+  "completion_tokens": 132,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- The renin-angiotensin-aldosterone system (RAAS) controls blood pressure by constricting blood vessels and increasing blood volume through sodium retention.\n- Baroreceptors in the carotid sinus and aortic arch detect changes in blood pressure, sending signals to the brainstem to adjust heart rate and blood vessel diameter.\n- The sympathetic nervous system releases norepinephrine, which increases heart rate and constricts blood vessels, raising blood pressure.\n- The kidneys regulate blood pressure by adjusting blood volume through the renin-angiotensin-aldosterone system and the balance of sodium and water retention or excretion."
+        }
+      }
+    ],
+    "created": 1794569948,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 132,
+      "prompt_tokens": 76,
+      "total_tokens": 208,
+      "prompt_tokens_details": {
+        "cached_tokens": 75
+      }
+    },
+    "id": "chatcmpl-lclSaaHLmP5b54xSIg5mPseXr7nIk1Zl",
+    "timings": {
+      "cache_n": 75,
+      "prompt_n": 1,
+      "prompt_ms": 21.006,
+      "prompt_per_token_ms": 21.006,
+      "prompt_per_second": 47.60544606302961,
+      "predicted_n": 132,
+      "predicted_ms": 2705.91,
+      "predicted_per_token_ms": 20.655801526717557,
+      "predicted_per_second": 48.41254882830545
+    }
+  }
+}

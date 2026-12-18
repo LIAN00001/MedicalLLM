@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 10,
+  "request_id": "MED_RESOURCE_10",
+  "seconds": 6.0022,
+  "prompt_tokens": 80,
+  "completion_tokens": 121,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe how prevalence influences the positive predictive value of a diagnostic test."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Prevalence is the proportion of a population with a specific disease at a given time, influencing the positive predictive value (PPV) of a diagnostic test.\n- Higher prevalence increases PPV because more positive test results come from truly diseased individuals, reducing false positives' impact.\n- Lower prevalence decreases PPV as a higher proportion of positive results are false positives, making it less likely that a positive test indicates actual disease presence.\n- PPV calculation depends on prevalence, sensitivity, and specificity; as prevalence increases, the proportion of true positives among all positive test results rises, enhancing diagnostic accuracy."
+        }
+      }
+    ],
+    "created": 1794570151,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 121,
+      "prompt_tokens": 80,
+      "total_tokens": 201,
+      "prompt_tokens_details": {
+        "cached_tokens": 62
+      }
+    },
+    "id": "chatcmpl-AAGgyf79J2jAseTZX53d3RzSIrtsGqgl",
+    "timings": {
+      "cache_n": 62,
+      "prompt_n": 18,
+      "prompt_ms": 66.355,
+      "prompt_per_token_ms": 3.686388888888889,
+      "prompt_per_second": 271.26817873558883,
+      "predicted_n": 121,
+      "predicted_ms": 5902.602,
+      "predicted_per_token_ms": 49.18835,
+      "predicted_per_second": 20.3300171686995
+    }
+  }
+}

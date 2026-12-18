@@ -1,0 +1,59 @@
+{
+  "input_sha256": {
+    "/home/admin01/下载/quant_med_llm/FINAL_RESOURCE_STANDARDIZED_20261210_aMCEQH/RESOURCE_CONFIGS_40_CANDIDATE.csv": "c9b1d976b61c77b91829ea6733e0b2635f08a42e5c56791c3a317a12c277e603",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3A/MANIFEST.json": "0eea0443b4c2837adcd6b9839e142b0532e8d704d561e5a351d5a8382f8b754d",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3A/MODEL_MACRO_SCORES_40.csv": "18ba0af8018ed2d6cd96477a83e272d66afa1895fd04461a6c4098d495537199"
+  },
+  "output_sha256": {
+    "RESOURCE_CONFIGS_40.csv": "c45b5f8ca4f1f2840d99991801f892f8074cc056b4cf2eec7f5649eb8eb1c005",
+    "RESOURCE_PAIRED_CHANGES_30.csv": "4481f9f8b10cd57ca4e496a179a57c3919995ae0a5c84827300a88e279efe774",
+    "RESOURCE_SENSITIVITY_SUMMARY_45.csv": "dee66836a81bf624c613624522929c0e73482292ef276ea6116321e01b667742",
+    "RESOURCE_TERMINATION_AUDIT_40.csv": "c04bf260852c99a2e4a84cbc68e56bae5880ac660980fe457d59d715c7893064",
+    "FIGURE3_A_GPU_MEMORY_40.csv": "c45b5f8ca4f1f2840d99991801f892f8074cc056b4cf2eec7f5649eb8eb1c005",
+    "FIGURE3_B_LATENCY_CHANGE_30.csv": "4481f9f8b10cd57ca4e496a179a57c3919995ae0a5c84827300a88e279efe774",
+    "FIGURE3_C_THROUGHPUT_CHANGE_30.csv": "4481f9f8b10cd57ca4e496a179a57c3919995ae0a5c84827300a88e279efe774",
+    "FIGURE3_D_GPU_SECONDS_40.csv": "c45b5f8ca4f1f2840d99991801f892f8074cc056b4cf2eec7f5649eb8eb1c005",
+    "DEPLOYMENT_QUALITY_RESOURCE_INPUT_40.csv": "c45b5f8ca4f1f2840d99991801f892f8074cc056b4cf2eec7f5649eb8eb1c005",
+    "run.py": "b5fba3e11597c35a038f6be86c5f67481a591b0ffb39396e33eee7b5a83dee20",
+    "SUMMARY.json": "aebcc07e2c43f6ff4247a61649f0fca2d6e44d6b6b0ef9347f829ab1388ffa18"
+  },
+  "summary": {
+    "configurations": 40,
+    "paired_resource_comparisons": 30,
+    "measured_requests": 400,
+    "native_stop_requests": 375,
+    "capped_with_final": 19,
+    "capped_no_final": 6,
+    "backend_counts": {
+      "LLAMA_CPP_CUDA": 28,
+      "VLLM": 12
+    },
+    "source_counts": {
+      "R10_VALIDATED_HISTORICAL_GGUF": 2,
+      "FIXED_CTX_LLAMA_20261210": 6,
+      "FIXED_KV_20261210": 12,
+      "REMEASURE_14": 7,
+      "REMEASURE_22": 11,
+      "FIX11_20261209": 2
+    },
+    "same_backend_pairs": 30,
+    "cross_backend_pairs": 0,
+    "same_backend_uncapped_pairs": 21,
+    "gpu_seconds_definition": "ALLOCATED_GPU_COUNT_TIMES_MEAN_OBSERVED_LATENCY",
+    "memory_definition": "MAX_SAMPLED_PEAK_AMONG_ALLOCATED_GPUS",
+    "sum_of_peaks_is_simultaneous_peak": false,
+    "memory_is_minimum_required": false,
+    "completion_throughput_is_useful_answer_throughput": false,
+    "resource_measurement_equivalence_verified": false,
+    "cross_backend_comparisons": "EXPLORATORY_ONLY",
+    "same_backend_proves_full_protocol_equivalence": false,
+    "resource_source_raw_remeasurement_performed": true,
+    "monetary_cost_available": false,
+    "energy_cost_available": false,
+    "clinical_scores_modified": false,
+    "canonical_modified": false,
+    "authority_modified": false,
+    "global_score_policy_approved": false,
+    "activated": false
+  }
+}

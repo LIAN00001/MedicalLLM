@@ -1,0 +1,62 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 10.0229,
+  "prompt_tokens": 64,
+  "completion_tokens": 1904,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF/NVIDIA-Nemotron-3-Nano-30B-A3B-Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Cardiac output, the product of heart rate and stroke volume, together with systemic vascular resistance, sets arterial pressure; baroreceptor reflexes rapidly modulate both heart rate and vessel tone to keep pressure within a narrow range.  \n\n- Autoregulatory mechanisms in arterioles — myogenic response to stretch and metabolic accumulation of adenosine, CO₂, and lactate — dilate or constrict vessels to preserve constant blood flow despite fluctuations in perfusion pressure.  \n\n- Hormonal systems — renin‑angiotensin‑aldosterone axis, antidiuretic hormone, and catecholamine release — adjust extracellular fluid volume and vascular tone, providing slower but powerful long‑term regulation of arterial pressure.  \n\n- Neural control integrates sympathetic drive to increase heart rate, contractility, and vasoconstriction, while parasympathetic activity reduces heart rate; these inputs enable rapid, moment‑to‑moment adjustments of blood pressure.",
+          "reasoning_content": "We need to answer: \"Describe the main physiological mechanisms regulating blood pressure.\" Provide four concise bullet points, totaling approximately 100 to 140 words. No intro or conclusion. So just four bullet points, each bullet point likely a sentence or short phrase. Must be concise, total words 100-140. Let's craft four bullet points each maybe 25-35 words, total around 120 words.\n\nBullet points: 1) Cardiac output (heart rate × stroke volume) and systemic vascular resistance are primary determinants; baroreceptor reflex adjusts both. 2) Autoregulatory mechanisms in arterioles (myogenic response, metabolic factors) maintain constant flow despite pressure changes. 3) Hormonal control: renin‑angiotensin‑aldosterone system, antidiuretic hormone, catecholamines modulate vascular tone and volume. 4) Neural influences: sympathetic and parasympathetic innervation alter heart rate, contractility, and vessel diameter, providing rapid adjustments.\n\nNow count words. Let's count precisely.\n\nBullet 1: \"Cardiac output (heart rate × stroke volume) and systemic vascular resistance are primary determinants; baroreceptor reflex adjusts both.\"\n\nCount words: Cardiac(1) output(2) (heart(3) rate(4) ×(5) stroke(6) volume)(7) and(8) systemic(9) vascular(10) resistance(11) are(12) primary(13) determinants;(14) baroreceptor(15) reflex(16) adjusts(17) both(18). That's 18 words.\n\nBullet 2: \"Autoregulatory mechanisms in arterioles (myogenic response, metabolic factors) maintain constant flow despite pressure changes.\"\n\nCount: Autoregulatory(1) mechanisms(2) in(3) arterioles(4) (myogenic(5) response,(6) metabolic(7) factors)(8) maintain(9) constant(10) flow(11) despite(12) pressure(12?) Wait we have \"pressure\" as word 12? Let's recount: after \"despite\" is word 12, \"pressure\" 13, \"changes\" 14. So total 14 words.\n\nBullet 3: \"Hormonal control: renin‑angiotensin‑aldosterone system, antidiuretic hormone, catecholamines modulate vascular tone and volume.\"\n\nCount: Hormonal(1) control:(2) renin‑angiotensin‑aldosterone(3) system,(4) antidiuretic(5) hormone,(6) catecholamines(7) modulate(8) vascular(9) tone(10) and(11) volume(12). That's 12 words.\n\nBullet 4: \"Neural influences: sympathetic and parasympathetic innervation alter heart rate, contractility, and vessel diameter, providing rapid adjustments.\"\n\nCount: Neural(1) influences:(2) sympathetic(3) and(4) parasympathetic(5) innervation(6) alter(7) heart(8) rate,(9) contractility,(10) and(11) vessel(12) diameter,(13) providing(14) rapid(15) adjustments(16). That's 16 words.\n\nTotal words = 18+14+12+16 = 60 words. That's too few; we need 100-140 words total. So we need longer bullet points, maybe 30-35 words each, total ~120. Let's expand each bullet to about 30 words.\n\nWe need exactly four bullet points, concise but total 100-140 words. Let's aim for about 30 words each => 120 total.\n\nBullet 1: \"Cardiac output, the product of heart rate and stroke volume, together with systemic vascular resistance, sets arterial pressure; baroreceptor reflexes rapidly modulate both heart rate and vessel tone to keep pressure within a narrow range.\"\n\nCount words: Cardiac(1) output,(2) the(3) product(4) of(5) heart(6) rate(7) and(8) stroke(9) volume,(10) together(11) with(12) systemic(13) vascular(14) resistance,(15) sets(16) arterial(17) pressure;(18) baroreceptor(19) reflexes(20) rapidly(21) modulate(22) both(23) heart(24) rate(25) and(26) vessel(27) tone(28) to(29) keep(30) pressure(31) within(32) a(33) narrow(34) range(35). That's 35 words.\n\nBullet 2: \"Autoregulatory mechanisms in arterioles — myogenic response to stretch and metabolic accumulation of adenosine, CO₂, and lactate — dilate or constrict vessels to preserve constant blood flow despite fluctuations in perfusion pressure.\"\n\nCount: Autoregulatory(1) mechanisms(2) in(3) arterioles — myogenic(4) response(5) to(6) stretch(7) and(8) metabolic(9) accumulation(10) of(11) adenosine,(12) CO₂,(13) and(14) lactate — dilate(15) or(16) constrict(17) vessels(18) to(19) preserve(20) constant(21) blood(22) flow(23) despite(24) fluctuations(25) in(26) perfusion(27) pressure(28). That's 28 words.\n\nBullet 3: \"Hormonal systems — renin‑angiotensin‑aldosterone axis, antidiuretic hormone, and catecholamine release — adjust extracellular fluid volume and vascular tone, providing slower but powerful long‑term regulation of arterial pressure.\"\n\nCount: Hormonal(1) systems — renin‑angiotensin‑aldosterone(2) axis,(3) antidiuretic(4) hormone,(5) and(6) catecholamine(7) release — adjust(8) extracellular(9) fluid(10) volume(11) and(12) vascular(13) tone,(14) providing(15) slower(16) but(17) powerful(18) long‑term(19) regulation(20) of(21) arterial(22) pressure(23). That's 23 words.\n\nBullet 4: \"Neural control integrates sympathetic drive to increase heart rate, contractility, and vasoconstriction, while parasympathetic activity reduces heart rate; these inputs enable rapid, moment‑to‑moment adjustments of blood pressure.\"\n\nCount: Neural(1) control(2) integrates(3) sympathetic(4) drive(5) to(6) increase(7) heart(8) rate,(9) contractility,(10) and(11) vasoconstriction,(12) while(13) parasympathetic(14) activity(15) reduces(16) heart(17) rate;(18) these(19) inputs(20) enable(21) rapid,(22) moment‑to‑moment(23) adjustments(24) of(25) blood(26) pressure(27). That's 27 words.\n\nNow total words: 35+28+23+27 = 113 words. That's within 100-140. Good.\n\nNow format as four concise bullet points, no intro or conclusion. Use bullet symbols? Probably hyphens or asterisks. Provide exactly four bullet points. Ensure total words 100-140. We have 113 words, okay.\n\nNow produce answer.\n"
+        }
+      }
+    ],
+    "created": 1794559698,
+    "model": "/home/admin01/.lmstudio/models/lmstudio-community/NVIDIA-Nemotron-3-Nano-30B-A3B-GGUF/NVIDIA-Nemotron-3-Nano-30B-A3B-Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1904,
+      "prompt_tokens": 64,
+      "total_tokens": 1968,
+      "prompt_tokens_details": {
+        "cached_tokens": 5
+      }
+    },
+    "id": "chatcmpl-LTlKBoDxQYXLzaY4KR890yfiwy8L6aJJ",
+    "timings": {
+      "cache_n": 5,
+      "prompt_n": 59,
+      "prompt_ms": 97.32,
+      "prompt_per_token_ms": 1.6494915254237288,
+      "prompt_per_second": 606.2474311549528,
+      "predicted_n": 1904,
+      "predicted_ms": 9922.553,
+      "predicted_per_token_ms": 5.214163426169207,
+      "predicted_per_second": 191.7853197659917
+    }
+  }
+}

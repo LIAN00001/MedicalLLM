@@ -1,0 +1,20 @@
+{
+  "matched_pairs": 5,
+  "model_configs": 40,
+  "primary_rows": 120,
+  "variant_rows": 480,
+  "group_summary_rows": 60,
+  "macro_exploratory_tests": 10,
+  "bootstrap_draws": 10000,
+  "random_seed": 42,
+  "statistical_unit": "SIZE_MATCHED_MODEL_PAIR",
+  "exact_sign_flip": true,
+  "model_pairs_randomly_sampled": false,
+  "parameter_size_matching_approximate": true,
+  "causal_effect_of_medical_specialization_identified": false,
+  "undefined_retention_policy": "COMPLETE_MATCHED_PAIRS_ONLY",
+  "global_score_policy_approved": false,
+  "canonical_modified": false,
+  "authority_modified": false,
+  "activated": false
+}

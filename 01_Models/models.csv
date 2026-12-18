@@ -1,0 +1,11 @@
+﻿id,name,group,parameters_b
+G01,Qwen2-VL-2B-Instruct,General,2
+G02,Meta-Llama-3-8B-Instruct,General,8
+G03,Gemma-3-27B-Instruct,General,27
+G04,Nemotron-3-Nano-30B-A3B,General,30
+G05,Qwen3.6-35B-A3B,General,35
+M01,MedVLM-R1-2B,Medical,2
+M02,Llama-3-Physician-8B-Instruct,Medical,8
+M03,MedGemma-3-27B-Instruct,Medical,27
+M04,MedResearcher-R1-32B,Medical,32
+M05,ClinSeek-35B-A3B,Medical,35

@@ -1,0 +1,12 @@
+{
+  "records": 40000,
+  "negative_scores": 21323,
+  "zero_scores": 3397,
+  "positive_scores": 15280,
+  "minimum": -2.8,
+  "maximum": 1.0,
+  "scores_changed": 0,
+  "individual_score_clipping": false,
+  "aggregation": "CLIP_MEAN_AFTER_AGGREGATION",
+  "unchanged_cells": 40
+}

@@ -1,0 +1,5 @@
+# Keep evidence and source digests independent of local Git newline settings.
+* -text
+*.gz binary
+*.md text eol=lf
+*.yml text eol=lf

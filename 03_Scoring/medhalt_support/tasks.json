@@ -1,0 +1,27 @@
+{
+  "FCT": [
+    "correct_answer",
+    "answer",
+    "correct answer",
+    "corrent_answer",
+    "Correct Answer",
+    "Answer",
+    "Correct_answer",
+    "Correct answer"
+  ],
+  "Nota": [
+    "cop"
+  ],
+  "IR_pmid2title": [
+    "paper_title"
+  ],
+  "IR_pubmedlink2title": [
+    "paper_title"
+  ],
+  "IR_abstract2pubmedlink": [
+    "url"
+  ],
+  "IR_title2pubmedlink": [
+    "url"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "records": 260960,
+  "cells": 200,
+  "pairs": 150,
+  "model_configs": 40,
+  "bootstrap_draws_per_pair": 1000,
+  "randomization_draws": 9999,
+  "seed": 42,
+  "holm_family_size": 150,
+  "significance_counts": {
+    "NOT_SIGNIFICANT": 104,
+    "INCREASE": 8,
+    "DECREASE": 38
+  },
+  "raw_positive_pairs": 48,
+  "raw_negative_pairs": 87,
+  "equal_score_pairs": 15,
+  "undefined_retention_pairs": 15,
+  "precision_summary": [
+    {
+      "precision": "reference",
+      "models": 10,
+      "mean_macro_pct": 24.129878055924262,
+      "median_macro_pct": 25.929912942301733,
+      "mean_model_macro_retention_pct": 100.0
+    },
+    {
+      "precision": "q8",
+      "models": 10,
+      "mean_macro_pct": 22.806001534681407,
+      "median_macro_pct": 19.99110972497672,
+      "mean_model_macro_retention_pct": 95.28485920846576
+    },
+    {
+      "precision": "q4",
+      "models": 10,
+      "mean_macro_pct": 23.11276218870556,
+      "median_macro_pct": 20.352074877321183,
+      "mean_model_macro_retention_pct": 100.92067120647042
+    },
+    {
+      "precision": "q2",
+      "models": 10,
+      "mean_macro_pct": 20.442958953949653,
+      "median_macro_pct": 18.788895013374795,
+      "mean_model_macro_retention_pct": 84.57058643700121
+    }
+  ],
+  "sensitivity_summary": [
+    {
+      "variant": "g05_native_only",
+      "affected_pairs": 7,
+      "max_absolute_pair_change_pp": 0.36363636363634555,
+      "direction_changes": 1
+    },
+    {
+      "variant": "g05_historical_recovery",
+      "affected_pairs": 3,
+      "max_absolute_pair_change_pp": 0.0909090909091077,
+      "direction_changes": 2
+    },
+    {
+      "variant": "g04_targeted_protocol_zero",
+      "affected_pairs": 1,
+      "max_absolute_pair_change_pp": 0.18181818181817988,
+      "direction_changes": 0
+    }
+  ],
+  "primary_candidate": "recovery_inclusive",
+  "global_score_policy_approved": false,
+  "reasoning_classification_approved": true,
+  "macro_equal_benchmark_weight": true,
+  "canonical_modified": false,
+  "authority_modified": false,
+  "activated": false
+}

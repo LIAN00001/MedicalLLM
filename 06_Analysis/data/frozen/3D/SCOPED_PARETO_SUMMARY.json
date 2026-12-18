@@ -1,0 +1,447 @@
+[
+  {
+    "scope": "ALL_CONFIGURATIONS",
+    "objective": "memory",
+    "eligible_configurations": 40,
+    "front_count": 8,
+    "members": [
+      "G01/q2",
+      "G02/q4",
+      "G02/q8",
+      "G05/bf16",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2"
+    ]
+  },
+  {
+    "scope": "ALL_CONFIGURATIONS",
+    "objective": "gpu_seconds",
+    "eligible_configurations": 40,
+    "front_count": 12,
+    "members": [
+      "G01/q4",
+      "G02/bf16",
+      "G04/q4",
+      "G04/q8",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "ALL_CONFIGURATIONS",
+    "objective": "latency",
+    "eligible_configurations": 40,
+    "front_count": 10,
+    "members": [
+      "G01/q4",
+      "G04/q4",
+      "G04/q8",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q4",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "ALL_CONFIGURATIONS",
+    "objective": "throughput",
+    "eligible_configurations": 40,
+    "front_count": 7,
+    "members": [
+      "G01/q2",
+      "G04/q2",
+      "G04/q4",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2"
+    ]
+  },
+  {
+    "scope": "ALL_CONFIGURATIONS",
+    "objective": "four_objective",
+    "eligible_configurations": 40,
+    "front_count": 22,
+    "members": [
+      "G01/q2",
+      "G01/q4",
+      "G02/bf16",
+      "G02/q4",
+      "G02/q8",
+      "G03/q2",
+      "G03/q4",
+      "G04/q2",
+      "G04/q4",
+      "G04/q8",
+      "G05/bf16",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2",
+      "M01/q4",
+      "M03/q2",
+      "M03/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "LLAMA_CPP_CUDA",
+    "objective": "memory",
+    "eligible_configurations": 28,
+    "front_count": 6,
+    "members": [
+      "G01/q2",
+      "G05/bf16",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2"
+    ]
+  },
+  {
+    "scope": "LLAMA_CPP_CUDA",
+    "objective": "gpu_seconds",
+    "eligible_configurations": 28,
+    "front_count": 11,
+    "members": [
+      "G01/q4",
+      "G04/q4",
+      "G04/q8",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "LLAMA_CPP_CUDA",
+    "objective": "latency",
+    "eligible_configurations": 28,
+    "front_count": 10,
+    "members": [
+      "G01/q4",
+      "G04/q4",
+      "G04/q8",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q4",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "LLAMA_CPP_CUDA",
+    "objective": "throughput",
+    "eligible_configurations": 28,
+    "front_count": 7,
+    "members": [
+      "G01/q2",
+      "G04/q2",
+      "G04/q4",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2"
+    ]
+  },
+  {
+    "scope": "LLAMA_CPP_CUDA",
+    "objective": "four_objective",
+    "eligible_configurations": 28,
+    "front_count": 15,
+    "members": [
+      "G01/q2",
+      "G01/q4",
+      "G04/q2",
+      "G04/q4",
+      "G04/q8",
+      "G05/bf16",
+      "G05/q2",
+      "G05/q4",
+      "G05/q8",
+      "M01/q2",
+      "M01/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "VLLM",
+    "objective": "memory",
+    "eligible_configurations": 12,
+    "front_count": 7,
+    "members": [
+      "G02/q2",
+      "G02/q4",
+      "G02/q8",
+      "M03/bf16",
+      "M03/q2",
+      "M03/q4",
+      "M03/q8"
+    ]
+  },
+  {
+    "scope": "VLLM",
+    "objective": "gpu_seconds",
+    "eligible_configurations": 12,
+    "front_count": 7,
+    "members": [
+      "G02/bf16",
+      "G02/q2",
+      "G02/q4",
+      "G02/q8",
+      "G03/q4",
+      "M03/q4",
+      "M03/q8"
+    ]
+  },
+  {
+    "scope": "VLLM",
+    "objective": "latency",
+    "eligible_configurations": 12,
+    "front_count": 8,
+    "members": [
+      "G02/bf16",
+      "G02/q2",
+      "G02/q4",
+      "G02/q8",
+      "G03/q4",
+      "M03/bf16",
+      "M03/q4",
+      "M03/q8"
+    ]
+  },
+  {
+    "scope": "VLLM",
+    "objective": "throughput",
+    "eligible_configurations": 12,
+    "front_count": 9,
+    "members": [
+      "G02/bf16",
+      "G02/q2",
+      "G02/q4",
+      "G02/q8",
+      "G03/q4",
+      "M03/bf16",
+      "M03/q2",
+      "M03/q4",
+      "M03/q8"
+    ]
+  },
+  {
+    "scope": "VLLM",
+    "objective": "four_objective",
+    "eligible_configurations": 12,
+    "front_count": 10,
+    "members": [
+      "G02/bf16",
+      "G02/q2",
+      "G02/q4",
+      "G02/q8",
+      "G03/q2",
+      "G03/q4",
+      "M03/bf16",
+      "M03/q2",
+      "M03/q4",
+      "M03/q8"
+    ]
+  },
+  {
+    "scope": "UNCAPPED_RESOURCE_PROBES",
+    "objective": "memory",
+    "eligible_configurations": 31,
+    "front_count": 9,
+    "members": [
+      "G01/q4",
+      "G02/q4",
+      "G02/q8",
+      "G05/q4",
+      "M01/q4",
+      "M03/q2",
+      "M03/q4",
+      "M04/q2",
+      "M05/q2"
+    ]
+  },
+  {
+    "scope": "UNCAPPED_RESOURCE_PROBES",
+    "objective": "gpu_seconds",
+    "eligible_configurations": 31,
+    "front_count": 10,
+    "members": [
+      "G01/q4",
+      "G02/bf16",
+      "G04/q4",
+      "G04/q8",
+      "G05/q4",
+      "M01/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "UNCAPPED_RESOURCE_PROBES",
+    "objective": "latency",
+    "eligible_configurations": 31,
+    "front_count": 9,
+    "members": [
+      "G01/q4",
+      "G04/bf16",
+      "G04/q4",
+      "G04/q8",
+      "G05/q4",
+      "M01/q4",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "UNCAPPED_RESOURCE_PROBES",
+    "objective": "throughput",
+    "eligible_configurations": 31,
+    "front_count": 3,
+    "members": [
+      "G01/q4",
+      "G04/q4",
+      "G05/q4"
+    ]
+  },
+  {
+    "scope": "UNCAPPED_RESOURCE_PROBES",
+    "objective": "four_objective",
+    "eligible_configurations": 31,
+    "front_count": 16,
+    "members": [
+      "G01/q4",
+      "G02/bf16",
+      "G02/q4",
+      "G02/q8",
+      "G03/q2",
+      "G03/q4",
+      "G04/q4",
+      "G04/q8",
+      "G05/q4",
+      "M01/q4",
+      "M03/q2",
+      "M03/q4",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "EXCLUDING_G04_G05",
+    "objective": "memory",
+    "eligible_configurations": 32,
+    "front_count": 11,
+    "members": [
+      "G01/q2",
+      "G02/q4",
+      "G02/q8",
+      "M01/q2",
+      "M03/bf16",
+      "M03/q2",
+      "M03/q4",
+      "M03/q8",
+      "M04/bf16",
+      "M04/q2",
+      "M05/q2"
+    ]
+  },
+  {
+    "scope": "EXCLUDING_G04_G05",
+    "objective": "gpu_seconds",
+    "eligible_configurations": 32,
+    "front_count": 8,
+    "members": [
+      "G01/q4",
+      "G02/bf16",
+      "M01/q4",
+      "M03/q8",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "EXCLUDING_G04_G05",
+    "objective": "latency",
+    "eligible_configurations": 32,
+    "front_count": 6,
+    "members": [
+      "G01/q4",
+      "M01/q4",
+      "M03/q8",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "EXCLUDING_G04_G05",
+    "objective": "throughput",
+    "eligible_configurations": 32,
+    "front_count": 6,
+    "members": [
+      "G01/q2",
+      "M01/q2",
+      "M03/q8",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  },
+  {
+    "scope": "EXCLUDING_G04_G05",
+    "objective": "four_objective",
+    "eligible_configurations": 32,
+    "front_count": 18,
+    "members": [
+      "G01/q2",
+      "G01/q4",
+      "G02/bf16",
+      "G02/q4",
+      "G02/q8",
+      "G03/q2",
+      "G03/q4",
+      "M01/q2",
+      "M01/q4",
+      "M03/bf16",
+      "M03/q2",
+      "M03/q4",
+      "M03/q8",
+      "M04/bf16",
+      "M04/q2",
+      "M05/bf16",
+      "M05/q2",
+      "M05/q4"
+    ]
+  }
+]

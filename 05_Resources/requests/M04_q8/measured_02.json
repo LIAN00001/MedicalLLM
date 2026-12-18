@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 10.7057,
+  "prompt_tokens": 76,
+  "completion_tokens": 216,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- **Baroreceptor Reflex**: Located in the carotid sinus and aortic arch, these stretch receptors detect changes in blood pressure and send signals to the brainstem to adjust heart rate and vascular resistance, maintaining homeostasis.\n\n- **Renin-Angiotensin-Aldosterone System (RAAS)**: Activated by low blood pressure, the kidney releases renin, which converts angiotensinogen to angiotensin I, then to angiotensin II. This potent vasoconstrictor increases blood pressure and stimulates aldosterone release to retain sodium and water.\n\n- **Sympathetic Nervous System**: Releases norepinephrine and epinephrine, increasing heart rate, contractility, and peripheral vascular resistance to elevate blood pressure during stress or hypotension.\n\n- **Natriuretic Peptides**: Produced by the heart, these hormones (ANP, BNP) lower blood pressure by promoting sodium and water excretion, vasodilation, and inhibition of RAAS, counteracting volume overload."
+        }
+      }
+    ],
+    "created": 1794570091,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 216,
+      "prompt_tokens": 76,
+      "total_tokens": 292,
+      "prompt_tokens_details": {
+        "cached_tokens": 75
+      }
+    },
+    "id": "chatcmpl-t1EA0BoPGGTJS7tHoLOZgpsCYXK1zb1r",
+    "timings": {
+      "cache_n": 75,
+      "prompt_n": 1,
+      "prompt_ms": 51.472,
+      "prompt_per_token_ms": 51.472,
+      "prompt_per_second": 19.428038545228475,
+      "predicted_n": 216,
+      "predicted_ms": 10595.252,
+      "predicted_per_token_ms": 49.28024186046512,
+      "predicted_per_second": 20.292108200918676
+    }
+  }
+}

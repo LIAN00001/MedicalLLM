@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 10,
+  "request_id": "MED_RESOURCE_10",
+  "seconds": 0.373,
+  "prompt_tokens": 70,
+  "completion_tokens": 149,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe how prevalence influences the positive predictive value of a diagnostic test."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Prevalence influences the positive predictive value of a diagnostic test in that it determines the likelihood that a test will be positive when the test is applied to a population with a certain prevalence. This means that the test's predictive value will be higher if the prevalence of the disease in the population is high, as the test will be more likely to detect the disease in the population. Conversely, if the prevalence of the disease is low, the test's predictive value will be lower. Additionally, the prevalence of the disease can influence the specificity of the test, as a test with a high prevalence will be more likely to detect the disease in the population, while a test with a low prevalence will be less likely to detect the disease in the population."
+        }
+      }
+    ],
+    "created": 1794569698,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 149,
+      "prompt_tokens": 70,
+      "total_tokens": 219,
+      "prompt_tokens_details": {
+        "cached_tokens": 52
+      }
+    },
+    "id": "chatcmpl-oxff1mHRsM2gge0oVJ8bjKwP3dWUHAQm",
+    "timings": {
+      "cache_n": 52,
+      "prompt_n": 18,
+      "prompt_ms": 5.809,
+      "prompt_per_token_ms": 0.32272222222222224,
+      "prompt_per_second": 3098.6400413152005,
+      "predicted_n": 149,
+      "predicted_ms": 361.69,
+      "predicted_per_token_ms": 2.443851351351351,
+      "predicted_per_second": 409.19019049462247
+    }
+  }
+}

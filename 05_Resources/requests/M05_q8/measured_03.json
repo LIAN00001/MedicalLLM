@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 3,
+  "request_id": "MED_RESOURCE_03",
+  "seconds": 1.4348,
+  "prompt_tokens": 62,
+  "completion_tokens": 172,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the difference between sensitivity and specificity in diagnostic testing."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Sensitivity measures the ability of a test to correctly identify patients who have the disease (true positive rate). A highly sensitive test minimizes false negatives, making it ideal for screening to rule out conditions.\n- Specificity measures the ability of a test to correctly identify patients who do not have the disease (true negative rate). A highly specific test minimizes false positives, making it useful for confirming a diagnosis.\n- There is typically a trade-off between the two: increasing sensitivity often decreases specificity, and vice versa. The optimal balance depends on the clinical context and the consequences of false results.\n- Sensitivity is calculated as TP / (TP + FN), while specificity is calculated as TN / (TN + FP), where TP, FN, TN, and FP represent true positives, false negatives, true negatives, and false positives, respectively."
+        }
+      }
+    ],
+    "created": 1794570097,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 172,
+      "prompt_tokens": 62,
+      "total_tokens": 234,
+      "prompt_tokens_details": {
+        "cached_tokens": 58
+      }
+    },
+    "id": "chatcmpl-jqyw5uVHqX2d1pabTVYTAq02pUuHC2vi",
+    "timings": {
+      "cache_n": 58,
+      "prompt_n": 4,
+      "prompt_ms": 56.776,
+      "prompt_per_token_ms": 14.194,
+      "prompt_per_second": 70.45230379033394,
+      "predicted_n": 172,
+      "predicted_ms": 1292.903,
+      "predicted_per_token_ms": 7.5608362573099415,
+      "predicted_per_second": 132.26050214130527
+    }
+  }
+}

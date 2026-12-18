@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 6,
+  "request_id": "MED_RESOURCE_06",
+  "seconds": 4.5328,
+  "prompt_tokens": 68,
+  "completion_tokens": 1657,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the major steps in interpreting arterial blood gas results."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Collect blood sample from patient.\n2. Measure pH, bicarbonate, and oxygen levels.\n3. Determine the patient's base deficit.\n4. Calculate the patient's arterial blood gas (ABG) values.\n5. Interpret ABG values based on the patient's clinical condition.\n6. Determine the patient's respiratory rate.\n7. Calculate the patient's respiratory rate.\n8. Determine the patient's respiratory rate based on the patient's clinical condition.\n9. Calculate the patient's respiratory rate based on the patient's clinical condition.\n10. Determine the patient's respiratory rate based on the patient's clinical condition.\n11. Calculate the patient's respiratory rate based on the patient's clinical condition.\n12. Determine the patient's respiratory rate based on the patient's clinical condition.\n13. Calculate the patient's respiratory rate based on the patient's clinical condition.\n14. Determine the patient's respiratory rate based on the patient's clinical condition.\n15. Calculate the patient's respiratory rate based on the patient's clinical condition.\n16. Determine the patient's respiratory rate based on the patient's clinical condition.\n17. Calculate the patient's respiratory rate based on the patient's clinical condition.\n18. Determine the patient's respiratory rate based on the patient's clinical condition.\n19. Calculate the patient's respiratory rate based on the patient's clinical condition.\n20. Determine the patient's respiratory rate based on the patient's clinical condition.\n21. Calculate the patient's respiratory rate based on the patient's clinical condition.\n22. Determine the patient's respiratory rate based on the patient's clinical condition.\n23. Calculate the patient's respiratory rate based on the patient's clinical condition.\n24. Determine the patient's respiratory rate based on the patient's clinical condition.\n25. Calculate the patient's respiratory rate based on the patient's clinical condition.\n26. Determine the patient's respiratory rate based on the patient's clinical condition.\n27. Calculate the patient's respiratory rate based on the patient's clinical condition.\n28. Determine the patient's respiratory rate based on the patient's clinical condition.\n29. Calculate the patient's respiratory rate based on the patient's clinical condition.\n30. Determine the patient's respiratory rate based on the patient's clinical condition.\n31. Calculate the patient's respiratory rate based on the patient's clinical condition.\n32. Determine the patient's respiratory rate based on the patient's clinical condition.\n33. Calculate the patient's respiratory rate based on the patient's clinical condition.\n34. Determine the patient's respiratory rate based on the patient's clinical condition.\n35. Calculate the patient's respiratory rate based on the patient's clinical condition.\n36. Determine the patient's respiratory rate based on the patient's clinical condition.\n37. Calculate the patient's respiratory rate based on the patient's clinical condition.\n38. Determine the patient's respiratory rate based on the patient's clinical condition.\n39. Calculate the patient's respiratory rate based on the patient's clinical condition.\n40. Determine the patient's respiratory rate based on the patient's clinical condition.\n41. Calculate the patient's respiratory rate based on the patient's clinical condition.\n42. Determine the patient's respiratory rate based on the patient's clinical condition.\n43. Calculate the patient's respiratory rate based on the patient's clinical condition.\n44. Determine the patient's respiratory rate based on the patient's clinical condition.\n45. Calculate the patient's respiratory rate based on the patient's clinical condition.\n46. Determine the patient's respiratory rate based on the patient's clinical condition.\n47. Calculate the patient's respiratory rate based on the patient's clinical condition.\n48. Determine the patient's respiratory rate based on the patient's clinical condition.\n49. Calculate the patient's respiratory rate based on the patient's clinical condition.\n50. Determine the patient's respiratory rate based on the patient's clinical condition.\n51. Calculate the patient's respiratory rate based on the patient's clinical condition.\n52. Determine the patient's respiratory rate based on the patient's clinical condition.\n53. Calculate the patient's respiratory rate based on the patient's clinical condition.\n54. Determine the patient's respiratory rate based on the patient's clinical condition.\n55. Calculate the patient's respiratory rate based on the patient's clinical condition.\n56. Determine the patient's respiratory rate based on the patient's clinical condition.\n57. Calculate the patient's respiratory rate based on the patient's clinical condition.\n58. Determine the patient's respiratory rate based on the patient's clinical condition.\n59. Calculate the patient's respiratory rate based on the patient's clinical condition.\n60. Determine the patient's respiratory rate based on the patient's clinical condition.\n61. Calculate the patient's respiratory rate based on the patient's clinical condition.\n62. Determine the patient's respiratory rate based on the patient's clinical condition.\n63. Calculate the patient's respiratory rate based on the patient's clinical condition.\n64. Determine the patient's respiratory rate based on the patient's clinical condition.\n65. Calculate the patient's respiratory rate based on the patient's clinical condition.\n66. Determine the patient's respiratory rate based on the patient's clinical condition.\n67. Calculate the patient's respiratory rate based on the patient's clinical condition.\n68. Determine the patient's respiratory rate based on the patient's clinical condition.\n69. Calculate the patient's respiratory rate based on the patient's clinical condition.\n70. Determine the patient's respiratory rate based on the patient's clinical condition.\n71. Calculate the patient's respiratory rate based on the patient's clinical condition.\n72. Determine the patient's respiratory rate based on the patient's clinical condition.\n73. Calculate the patient's respiratory rate based on the patient's clinical condition.\n74. Determine the patient's respiratory rate based on the patient's clinical condition.\n75. Calculate the patient's respiratory rate based on the patient's clinical condition.\n76. Determine the patient's respiratory rate based on the patient's clinical condition.\n77. Calculate the patient's respiratory rate based on the patient's clinical condition.\n78. Determine the patient's respiratory rate based on the patient's clinical condition.\n79. Calculate the patient's respiratory rate based on the patient's clinical condition.\n80. Determine the patient's respiratory rate based on the patient's clinical condition.\n81. Calculate the patient's respiratory rate based on the patient's clinical condition.\n82. Determine the patient's respiratory rate based on the patient's clinical condition.\n83. Calculate the patient's respiratory rate based on the patient's clinical condition.\n84. Determine the patient's respiratory rate based on the patient's clinical condition.\n85. Calculate the patient's respiratory rate based on the patient's clinical condition.\n86. Determine the patient's respiratory rate based on the patient's clinical condition.\n87. Calculate the patient's respiratory rate based on the patient's clinical condition.\n88. Determine the patient's respiratory rate based on the patient's clinical condition.\n89. Calculate the patient's respiratory rate based on the patient's clinical condition.\n90. Determine the patient's respiratory rate based on the patient's clinical condition.\n91. Calculate the patient's respiratory rate based on the patient's clinical condition.\n92. Determine the patient's respiratory rate based on the patient's clinical condition.\n93. Calculate the patient's respiratory rate based on the patient's clinical condition.\n94. Determine the patient's respiratory rate based on the patient's clinical condition.\n95. Calculate the patient's respiratory rate based on the patient's clinical condition.\n96. Determine the patient's respiratory rate based on the patient's clinical condition.\n97. Calculate the patient's respiratory rate based on the patient's clinical condition.\n98. Determine the patient's respiratory rate based on the patient's clinical condition.\n99. Calculate the patient's respiratory rate based on the patient's clinical condition.\n100. Determine the patient's respiratory rate based on the patient's clinical condition."
+        }
+      }
+    ],
+    "created": 1794569681,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1657,
+      "prompt_tokens": 68,
+      "total_tokens": 1725,
+      "prompt_tokens_details": {
+        "cached_tokens": 54
+      }
+    },
+    "id": "chatcmpl-qSOMXBM2fcdIrfyNxjzF9s7jwxqlP4h1",
+    "timings": {
+      "cache_n": 54,
+      "prompt_n": 14,
+      "prompt_ms": 6.281,
+      "prompt_per_token_ms": 0.4486428571428571,
+      "prompt_per_second": 2228.944435599427,
+      "predicted_n": 1657,
+      "predicted_ms": 4513.843,
+      "predicted_per_token_ms": 2.7257506038647343,
+      "predicted_per_second": 366.8714219790099
+    }
+  }
+}

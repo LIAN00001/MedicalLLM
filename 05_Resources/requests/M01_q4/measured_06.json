@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 6,
+  "request_id": "MED_RESOURCE_06",
+  "seconds": 0.1949,
+  "prompt_tokens": 57,
+  "completion_tokens": 67,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the major steps in interpreting arterial blood gas results."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Collect arterial blood sample\n- Measure pH, bicarbonate, and oxygen tension\n- Interpret results in context of patient's clinical condition\n- Consider other factors such as age, gender, and medications\n- Use standard reference ranges to determine normal values\n- Consider potential causes of abnormal results\n- Provide patient with appropriate treatment recommendations"
+        }
+      }
+    ],
+    "created": 1794569763,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 67,
+      "prompt_tokens": 57,
+      "total_tokens": 124,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      }
+    },
+    "id": "chatcmpl-nPQj1iFTLvkRVxJ0HoAmV7PRhz66N8Aa",
+    "timings": {
+      "cache_n": 41,
+      "prompt_n": 16,
+      "prompt_ms": 5.94,
+      "prompt_per_token_ms": 0.37125,
+      "prompt_per_second": 2693.6026936026933,
+      "predicted_n": 67,
+      "predicted_ms": 179.367,
+      "predicted_per_token_ms": 2.717681818181818,
+      "predicted_per_second": 367.96066166017164
+    }
+  }
+}

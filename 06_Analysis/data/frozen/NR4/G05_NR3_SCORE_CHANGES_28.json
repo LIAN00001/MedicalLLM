@@ -1,0 +1,198 @@
+[
+  {
+    "config": "G05/bf16",
+    "benchmark": "MedCalc",
+    "question_id": "685",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/bf16",
+    "benchmark": "MedHALT",
+    "question_id": "44b6769a-5d3a-4255-8f74-fde1880c632d",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/bf16",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-104",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/bf16",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1968",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/bf16",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-964",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedCalc",
+    "question_id": "341",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedCalc",
+    "question_id": "349",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedCalc",
+    "question_id": "734",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedCalc",
+    "question_id": "736",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedCalc",
+    "question_id": "755",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedHALT",
+    "question_id": "c5ed98ca-74df-495e-8e0a-07e10546f137",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1270",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1556",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1904",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-21",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-2430",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-583",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-810",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-889",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-915",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-964",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q2",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-989",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q4",
+    "benchmark": "MedCalc",
+    "question_id": "1022",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q4",
+    "benchmark": "MedCalc",
+    "question_id": "1032",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q4",
+    "benchmark": "MedCalc",
+    "question_id": "1033",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q4",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1335",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q8",
+    "benchmark": "MedCalc",
+    "question_id": "1029",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  },
+  {
+    "config": "G05/q8",
+    "benchmark": "MedXpertQA",
+    "question_id": "Text-1479",
+    "previous_score": 0.0,
+    "candidate_score": 1
+  }
+]

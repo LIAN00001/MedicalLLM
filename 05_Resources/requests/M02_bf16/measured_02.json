@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 5.8933,
+  "prompt_tokens": 65,
+  "completion_tokens": 278,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Baroreceptor: This is a negative feedback mechanism that maintains blood pressure within a narrow range. Baroreceptors are located in the walls of the carotid arteries and aortic arch. They detect changes in blood pressure and send signals to the brain, which then adjusts the sympathetic and parasympathetic activity to maintain blood pressure.\n\n2. Renin-Angiotensin System (RAS): This system regulates blood volume and pressure. Renin, an enzyme produced in the kidneys, converts a plasma protein into angiotensin I. Angiotensin I is then converted into angiotensin II by an enzyme in the lungs. Angiotensin II constricts blood vessels, increasing blood pressure.\n\n3. Sympathetic Nervous System: The sympathetic nervous system, part of the autonomic nervous system, regulates blood pressure. When activated, it increases heart rate, contracts blood vessels, and releases hormones that increase blood pressure. This system is activated during stress or exercise.\n\n4. Parasympathetic Nervous System: This system also regulates blood pressure. When activated, it slows heart rate, dilates blood vessels, and decreases blood pressure. This system is activated during rest or relaxation. These mechanisms work together to maintain a stable blood pressure within normal limits. Any imbalance can lead to hypertension or hypotension."
+        }
+      }
+    ],
+    "created": 1794569801,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 278,
+      "prompt_tokens": 65,
+      "total_tokens": 343,
+      "prompt_tokens_details": {
+        "cached_tokens": 43
+      }
+    },
+    "id": "chatcmpl-sVobgM3mCYNzCC9WauDxTtfZ7j0lAxhs",
+    "timings": {
+      "cache_n": 43,
+      "prompt_n": 22,
+      "prompt_ms": 26.318,
+      "prompt_per_token_ms": 1.1962727272727274,
+      "prompt_per_second": 835.9297818983205,
+      "predicted_n": 278,
+      "predicted_ms": 5864.111,
+      "predicted_per_token_ms": 21.17007581227437,
+      "predicted_per_second": 47.23648648533427
+    }
+  }
+}

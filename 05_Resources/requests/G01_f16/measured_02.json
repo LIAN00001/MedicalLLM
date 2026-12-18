@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 1.795,
+  "prompt_tokens": 66,
+  "completion_tokens": 325,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Autonomic nervous system: The sympathetic nervous system (SNS) and parasympathetic nervous system (PNS) work together to regulate blood pressure. The SNS increases blood pressure by constricting blood vessels and increasing heart rate, while the PNS decreases blood pressure by dilating blood vessels and slowing heart rate.\n2. Renin-angiotensin-aldosterone system (RAAS): The RAAS is a complex network of hormones and enzymes that regulates blood pressure. It includes the renin-angiotensin system (RAS), which converts angiotensinogen to angiotensin I, which is then converted to angiotensin II by angiotensin-converting enzyme (ACE). Angiotensin II constricts blood vessels and increases blood pressure, while aldosterone, a hormone produced by the adrenal glands, increases blood pressure by increasing sodium and water retention.\n3. Heart rate and stroke volume: The heart rate and stroke volume are regulated by the autonomic nervous system and the sympathetic nervous system. The heart rate is controlled by the sinoatrial node, which is a pacemaker located in the heart. The sympathetic nervous system increases heart rate and stroke volume, while the parasympathetic nervous system decreases heart rate and stroke volume.\n4. Blood volume and blood pressure: Blood volume is regulated by the kidneys, which maintain a constant blood volume by regulating the amount of fluid in the body. Blood pressure is regulated by the autonomic nervous system and the sympathetic nervous system, which increase blood pressure and decrease blood volume, respectively."
+        }
+      }
+    ],
+    "created": 1794569678,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 325,
+      "prompt_tokens": 66,
+      "total_tokens": 391,
+      "prompt_tokens_details": {
+        "cached_tokens": 52
+      }
+    },
+    "id": "chatcmpl-zKiSNgcUMjAtP1DbjNW73OUjCWe9wM4U",
+    "timings": {
+      "cache_n": 52,
+      "prompt_n": 14,
+      "prompt_ms": 8.043,
+      "prompt_per_token_ms": 0.5744999999999999,
+      "prompt_per_second": 1740.644038294169,
+      "predicted_n": 325,
+      "predicted_ms": 1777.837,
+      "predicted_per_token_ms": 5.487151234567901,
+      "predicted_per_second": 182.2439289991152
+    }
+  }
+}

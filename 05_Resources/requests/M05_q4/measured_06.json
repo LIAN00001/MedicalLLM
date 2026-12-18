@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 6,
+  "request_id": "MED_RESOURCE_06",
+  "seconds": 0.8696,
+  "prompt_tokens": 62,
+  "completion_tokens": 124,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the major steps in interpreting arterial blood gas results."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- First, assess the pH to determine if the patient is acidotic (pH < 7.35) or alkalotic (pH > 7.45).\n- Next, evaluate the pCO2 and pO2 to identify respiratory versus metabolic causes; a low pCO2 suggests respiratory alkalosis, while a high pCO2 indicates respiratory acidosis.\n- Then, examine the bicarbonate (HCO3) level to confirm metabolic compensation or primary metabolic disorders.\n- Finally, calculate the anion gap and check for mixed disorders by comparing expected compensation with actual values."
+        }
+      }
+    ],
+    "created": 1794570078,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 124,
+      "prompt_tokens": 62,
+      "total_tokens": 186,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-lBw4cgjHhRzQcXW8LfEcAfFUrftJdUIw",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 62,
+      "prompt_ms": 72.986,
+      "prompt_per_token_ms": 1.1771935483870968,
+      "prompt_per_second": 849.4779820787548,
+      "predicted_n": 124,
+      "predicted_ms": 725.054,
+      "predicted_per_token_ms": 5.894747967479675,
+      "predicted_per_second": 169.6425369696602
+    }
+  }
+}

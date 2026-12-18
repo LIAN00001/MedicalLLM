@@ -1,0 +1,495 @@
+{
+  "pareto_changes": {
+    "memory": {
+      "old_count": 7,
+      "new_count": 8,
+      "added": [
+        "G02/q4",
+        "G02/q8"
+      ],
+      "removed": [
+        "M03/q2"
+      ]
+    },
+    "gpu_seconds": {
+      "old_count": 10,
+      "new_count": 12,
+      "added": [
+        "G02/bf16",
+        "M04/q2"
+      ],
+      "removed": []
+    },
+    "latency": {
+      "old_count": 10,
+      "new_count": 10,
+      "added": [],
+      "removed": []
+    },
+    "throughput": {
+      "old_count": 7,
+      "new_count": 7,
+      "added": [],
+      "removed": []
+    },
+    "four_objective": {
+      "old_count": 19,
+      "new_count": 22,
+      "added": [
+        "G02/q4",
+        "G02/q8",
+        "G03/q2"
+      ],
+      "removed": []
+    }
+  },
+  "deployment_old": {
+    "variant": "recovery_inclusive",
+    "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+    "scenarios": 50,
+    "feasible_scenarios": 50,
+    "infeasible_scenarios": 0,
+    "unique_nonempty_feasible_sets": 20,
+    "selection_changed": 38,
+    "family_changed": 20,
+    "precision_changed": 24,
+    "positive_gain_scenarios": 38,
+    "mean_gain_pp": 2.774055825416149,
+    "median_gain_pp": 1.5641531429708735,
+    "maximum_gain_pp": 8.540512295627718,
+    "unique_feasible_set_mean_gain_pp": 3.326219468297536,
+    "unique_feasible_set_selection_changes": 16,
+    "prospective_validation": false
+  },
+  "deployment_final": {
+    "variant": "recovery_inclusive",
+    "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+    "scenarios": 50,
+    "feasible_scenarios": 50,
+    "infeasible_scenarios": 0,
+    "unique_nonempty_feasible_sets": 26,
+    "selection_changed": 38,
+    "family_changed": 11,
+    "precision_changed": 34,
+    "positive_gain_scenarios": 38,
+    "mean_gain_pp": 3.254587046846855,
+    "median_gain_pp": 1.8924045960545932,
+    "maximum_gain_pp": 10.127586084517105,
+    "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+    "unique_feasible_set_selection_changes": 20,
+    "prospective_validation": false
+  },
+  "task_old": {
+    "task_scenario_combinations": 250,
+    "selection_changed": 158,
+    "strict_improvements": 124,
+    "changed_within_tie": 34,
+    "unchanged": 92,
+    "no_shared_optimum": 46,
+    "unique_feasible_sets": 20,
+    "unique_sets_no_shared_optimum": 18
+  },
+  "task_final": {
+    "task_scenario_combinations": 250,
+    "selection_changed": 145,
+    "strict_improvements": 110,
+    "changed_within_tie": 35,
+    "unchanged": 105,
+    "no_shared_optimum": 45,
+    "unique_feasible_sets": 26,
+    "unique_sets_no_shared_optimum": 22
+  },
+  "task_baseline_match": true,
+  "adjacent_old": [
+    {
+      "benchmark": "HealthBench",
+      "step": "ref_to_q8",
+      "n_models": 5,
+      "median_memory_change_pct": -3.0049923195084483,
+      "median_gpu_seconds_change_pct": -42.0510989693282,
+      "median_score_change_pp": 0.18931663317791703
+    },
+    {
+      "benchmark": "HealthBench",
+      "step": "q8_to_q4",
+      "n_models": 5,
+      "median_memory_change_pct": -26.441771052957954,
+      "median_gpu_seconds_change_pct": -20.18978225874778,
+      "median_score_change_pp": -0.2010470256750576
+    },
+    {
+      "benchmark": "HealthBench",
+      "step": "q4_to_q2",
+      "n_models": 5,
+      "median_memory_change_pct": -43.217354556979856,
+      "median_gpu_seconds_change_pct": -9.140127388535024,
+      "median_score_change_pp": -3.763483206431772
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": -0.09090909090909927
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": -0.27272727272727426
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": -4.818181818181818
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": -0.13888888888888928
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": 0.7777777777777777
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": -3.416666666666668
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": 0.040816326530611846
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": -0.040816326530611846
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": -1.0816326530612255
+    },
+    {
+      "benchmark": "SCT",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": 0.5016192300675053
+    },
+    {
+      "benchmark": "SCT",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": -0.41233351578179267
+    },
+    {
+      "benchmark": "SCT",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": -3.5641306330961626
+    },
+    {
+      "benchmark": "Macro",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": 0.13232886818397915
+    },
+    {
+      "benchmark": "Macro",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": 0.18489812724189214
+    },
+    {
+      "benchmark": "Macro",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": -3.2421762313108875
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": -8.801003020785625,
+      "median_gpu_seconds_change_pct": -40.87011227881817,
+      "median_score_change_pp": 0.0
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -28.539102177447873,
+      "median_gpu_seconds_change_pct": -28.089983107863056,
+      "median_score_change_pp": 0.0
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -35.3634943868619,
+      "median_gpu_seconds_change_pct": -8.81639493116479,
+      "median_score_change_pp": 0.0
+    }
+  ],
+  "adjacent_final": [
+    {
+      "benchmark": "HealthBench",
+      "step": "ref_to_q8",
+      "n_models": 5,
+      "median_memory_change_pct": 2.989462653548358,
+      "median_gpu_seconds_change_pct": -65.36266113112326,
+      "median_score_change_pp": 0.18931663317791703
+    },
+    {
+      "benchmark": "HealthBench",
+      "step": "q8_to_q4",
+      "n_models": 5,
+      "median_memory_change_pct": -39.80780101752403,
+      "median_gpu_seconds_change_pct": -20.18978225874778,
+      "median_score_change_pp": -0.2010470256750576
+    },
+    {
+      "benchmark": "HealthBench",
+      "step": "q4_to_q2",
+      "n_models": 5,
+      "median_memory_change_pct": -31.018233968449096,
+      "median_gpu_seconds_change_pct": -9.140127388535024,
+      "median_score_change_pp": -3.763483206431772
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": -0.09090909090909927
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": -0.27272727272727426
+    },
+    {
+      "benchmark": "MedCalc",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": -4.818181818181818
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": -0.13888888888888928
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": 0.7777777777777777
+    },
+    {
+      "benchmark": "MedHALT",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": -3.416666666666668
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": 0.040816326530611846
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": -0.040816326530611846
+    },
+    {
+      "benchmark": "MedXpertQA",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": -1.0816326530612255
+    },
+    {
+      "benchmark": "SCT",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": 0.5016192300675053
+    },
+    {
+      "benchmark": "SCT",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": -0.41233351578179267
+    },
+    {
+      "benchmark": "SCT",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": -3.5641306330961626
+    },
+    {
+      "benchmark": "Macro",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": 0.13232886818397915
+    },
+    {
+      "benchmark": "Macro",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": 0.18489812724189214
+    },
+    {
+      "benchmark": "Macro",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": -3.2421762313108875
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "ref_to_q8",
+      "n_models": 10,
+      "median_memory_change_pct": 2.133898929488276,
+      "median_gpu_seconds_change_pct": -53.860838728754715,
+      "median_score_change_pp": 0.0
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "q8_to_q4",
+      "n_models": 10,
+      "median_memory_change_pct": -36.51395290605171,
+      "median_gpu_seconds_change_pct": -27.781241858934052,
+      "median_score_change_pp": 0.0
+    },
+    {
+      "benchmark": "HealthBench_ALL",
+      "step": "q4_to_q2",
+      "n_models": 10,
+      "median_memory_change_pct": -29.60135573413018,
+      "median_gpu_seconds_change_pct": -3.1805254125609084,
+      "median_score_change_pp": 0.0
+    }
+  ],
+  "example_final": {
+    "scenario_id": "S13",
+    "gpu_budget": "1",
+    "per_gpu_memory_budget_mib": "16384.0",
+    "per_gpu_memory_budget_gib": "16.0",
+    "latency_budget_sec": "5.0",
+    "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+    "variant": "recovery_inclusive",
+    "feasible_configs": "13",
+    "feasible_members": "G01/f16;G01/q2;G01/q4;G01/q8;G02/q2;G02/q4;G02/q8;M01/f16;M01/q4;M01/q8;M02/q8;M04/q2;M05/q2",
+    "reference_based_config": "M05/q2",
+    "quantization_aware_config": "M04/q2",
+    "reference_based_deployed_score_pct": "16.614137267585544",
+    "quantization_aware_deployed_score_pct": "23.875345052684956",
+    "quality_gain_pp": "7.261207785099412",
+    "selection_changed": "True",
+    "family_changed": "True",
+    "precision_changed": "False",
+    "reference_based_gpu_count": "1",
+    "quantization_aware_gpu_count": "1",
+    "reference_based_max_single_gpu_peak_mib": "12885.0",
+    "quantization_aware_max_single_gpu_peak_mib": "14109.0",
+    "reference_based_mean_observed_latency_sec": "0.8559",
+    "quantization_aware_mean_observed_latency_sec": "3.2097",
+    "reference_based_gpu_seconds_per_request_proxy": "0.8559",
+    "quantization_aware_gpu_seconds_per_request_proxy": "3.2097"
+  },
+  "updated_resource_configs": [
+    "G01/q4",
+    "G01/q8",
+    "G02/bf16",
+    "G02/q2",
+    "G02/q4",
+    "G02/q8",
+    "G03/bf16",
+    "G03/q2",
+    "G03/q4",
+    "G03/q8",
+    "G05/bf16",
+    "G05/q2",
+    "G05/q4",
+    "G05/q8",
+    "M03/bf16",
+    "M03/q2",
+    "M03/q4",
+    "M03/q8",
+    "M04/bf16",
+    "M05/bf16"
+  ],
+  "clinical_scores_changed": false,
+  "scenario_budgets_changed": false,
+  "alternative_grid_status": "REUSE_ORIGINAL_LOCAL_ANALYSIS_REQUIRED"
+}

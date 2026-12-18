@@ -1,0 +1,182 @@
+{
+  "input_sha256": {
+    "/home/admin01/下载/quant_med_llm/FINAL_STATISTICS_20261210_MUf0aX/3C/MANIFEST.json": "87f653f7b8c8450981ee7b165a8f5407b9940be5a20129db5fa88f2c6a0a930c",
+    "/home/admin01/下载/quant_med_llm/FINAL_STATISTICS_20261210_MUf0aX/3C/DEPLOYMENT_QUALITY_RESOURCE_INPUT_40.csv": "c45b5f8ca4f1f2840d99991801f892f8074cc056b4cf2eec7f5649eb8eb1c005",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3A/MANIFEST.json": "0eea0443b4c2837adcd6b9839e142b0532e8d704d561e5a351d5a8382f8b754d",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3A/BENCHMARK_SCORES_200.csv": "d3a645b119cebb7942e81828fa264b978b8a86437036a2ee6bf05f2839eadaaf",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3A/MODEL_MACRO_SCORES_40.csv": "18ba0af8018ed2d6cd96477a83e272d66afa1895fd04461a6c4098d495537199",
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3D/DEPLOYMENT_SCENARIO_BUDGETS_50.csv": "857d2df41fbea61a6d17c805c8f8b3686e8c144198a7a9df574c9168320db00e"
+  },
+  "output_sha256": {
+    "FIGURE4_PARETO_MACRO_40.csv": "4845d3a8670496012541fad7ec3e3492aa7da0319e179d940dcf3ac4cecf5090",
+    "PARETO_BY_BENCHMARK_200.csv": "c8b9c6990574b2d7e88eeaf027355f1971fd0777c33674caca7dbdc7469d614f",
+    "PARETO_MACRO_VARIANTS_160.csv": "0149071bab4a82c949582077aa0af26ac0a2515b26f04f7ec79c3195f0a99a7c",
+    "DEPLOYMENT_SCENARIO_BUDGETS_50.csv": "d06e6a486b132581c4bad401d05438b7e7e5c99c35d9c0be980da5a997b2ff69",
+    "DEPLOYMENT_MAIN_RESULTS_50.csv": "ffb15dede9853b1c08ced708ed5cd15add9f56d16a507ad77e79f9342a89c143",
+    "DEPLOYMENT_VARIANT_RESULTS_200.csv": "39b12efe1c81656eff4e0e0d2e2648ec454bdd9b1698c7486e85d6ae56a5929a",
+    "DEPLOYMENT_VARIANT_SUMMARY_4.csv": "dcfadced544db9f5d015c313370fc6631ac265201a21022715d4b62ead957742",
+    "FIGURE4_A_MEMORY_40.csv": "56e049cb229902e75e33d972e10dbec39ad95f6a13a8b5dbdaa00cedbf5e8ba4",
+    "FIGURE4_B_GPU_SECONDS_40.csv": "b3cdde8cc988d05cec8b5bf0b95077a99cd43672b3b7293aeab9adeabcb04fd8",
+    "FIGURE4_C_LATENCY_40.csv": "48e3bdf51fa1e6654acf27423c3b36b2978d302d99bea95683f0ae6fcd2deb59",
+    "FIGURE4_D_THROUGHPUT_40.csv": "088fa0cbf2083dca74e6dc0c81fd3193fb27e5556ad52d0807f7dff6f0345dcf",
+    "run.py": "2e387748b52f6313bb544368d52bd4562f46d3ff1e429ea2d41fa4b384e8e45c",
+    "SCOPED_PARETO_SUMMARY.json": "f57d86bb37b394f7ba1919abbac3c8f2cca31a99b224971af657cc9b861c2ae7",
+    "SUMMARY.json": "87b47c3eaea284ec9079e7a19a8d89f6c9bb908ba010aee6a7898f74588b7ddf"
+  },
+  "summary": {
+    "configurations": 40,
+    "benchmark_cells": 200,
+    "figure4_panels": 4,
+    "objectives": {
+      "memory": [
+        [
+          "quality_pct",
+          -1
+        ],
+        [
+          "max_single_gpu_peak_mib",
+          1
+        ]
+      ],
+      "gpu_seconds": [
+        [
+          "quality_pct",
+          -1
+        ],
+        [
+          "gpu_seconds_per_request_proxy",
+          1
+        ]
+      ],
+      "latency": [
+        [
+          "quality_pct",
+          -1
+        ],
+        [
+          "mean_observed_latency_sec",
+          1
+        ]
+      ],
+      "throughput": [
+        [
+          "quality_pct",
+          -1
+        ],
+        [
+          "observed_completion_tokens_per_sec",
+          -1
+        ]
+      ],
+      "four_objective": [
+        [
+          "quality_pct",
+          -1
+        ],
+        [
+          "gpu_count",
+          1
+        ],
+        [
+          "max_single_gpu_peak_mib",
+          1
+        ],
+        [
+          "gpu_seconds_per_request_proxy",
+          1
+        ]
+      ]
+    },
+    "macro_variant_rows": 160,
+    "scenarios": 50,
+    "scenario_grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+    "scenario_source_paths": [
+      "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3D/DEPLOYMENT_SCENARIO_BUDGETS_50.csv"
+    ],
+    "historical_grid_provenance_fully_verified": false,
+    "deployment_variant_rows": 200,
+    "deployment_summary": [
+      {
+        "variant": "recovery_inclusive",
+        "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+        "scenarios": 50,
+        "feasible_scenarios": 50,
+        "infeasible_scenarios": 0,
+        "unique_nonempty_feasible_sets": 26,
+        "selection_changed": 38,
+        "family_changed": 11,
+        "precision_changed": 34,
+        "positive_gain_scenarios": 38,
+        "mean_gain_pp": 3.254587046846855,
+        "median_gain_pp": 1.8924045960545932,
+        "maximum_gain_pp": 10.127586084517105,
+        "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+        "unique_feasible_set_selection_changes": 20,
+        "prospective_validation": false
+      },
+      {
+        "variant": "g05_native_only",
+        "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+        "scenarios": 50,
+        "feasible_scenarios": 50,
+        "infeasible_scenarios": 0,
+        "unique_nonempty_feasible_sets": 26,
+        "selection_changed": 38,
+        "family_changed": 11,
+        "precision_changed": 34,
+        "positive_gain_scenarios": 38,
+        "mean_gain_pp": 3.266370184344279,
+        "median_gain_pp": 1.9569582963225827,
+        "maximum_gain_pp": 10.127586084517105,
+        "unique_feasible_set_mean_gain_pp": 3.733658465190875,
+        "unique_feasible_set_selection_changes": 20,
+        "prospective_validation": false
+      },
+      {
+        "variant": "g05_historical_recovery",
+        "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+        "scenarios": 50,
+        "feasible_scenarios": 50,
+        "infeasible_scenarios": 0,
+        "unique_nonempty_feasible_sets": 26,
+        "selection_changed": 38,
+        "family_changed": 11,
+        "precision_changed": 34,
+        "positive_gain_scenarios": 38,
+        "mean_gain_pp": 3.254587046846855,
+        "median_gain_pp": 1.8924045960545932,
+        "maximum_gain_pp": 10.127586084517105,
+        "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+        "unique_feasible_set_selection_changes": 20,
+        "prospective_validation": false
+      },
+      {
+        "variant": "g04_targeted_protocol_zero",
+        "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+        "scenarios": 50,
+        "feasible_scenarios": 50,
+        "infeasible_scenarios": 0,
+        "unique_nonempty_feasible_sets": 26,
+        "selection_changed": 38,
+        "family_changed": 11,
+        "precision_changed": 34,
+        "positive_gain_scenarios": 38,
+        "mean_gain_pp": 3.254587046846855,
+        "median_gain_pp": 1.8924045960545932,
+        "maximum_gain_pp": 10.127586084517105,
+        "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+        "unique_feasible_set_selection_changes": 20,
+        "prospective_validation": false
+      }
+    ],
+    "mixed_backend_pareto": "EXPLORATORY_ONLY",
+    "memory_is_minimum_required": false,
+    "cost_is_monetary": false,
+    "resource_probes_match_all_clinical_requests": false,
+    "deployment_selection_evaluated_out_of_sample": false,
+    "global_score_policy_approved": false,
+    "canonical_modified": false,
+    "authority_modified": false,
+    "activated": false
+  }
+}

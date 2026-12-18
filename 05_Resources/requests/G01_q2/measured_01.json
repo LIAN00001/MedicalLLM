@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 0.6027,
+  "prompt_tokens": 71,
+  "completion_tokens": 217,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "HbA1c is a measure of long-term blood glucose control. It is calculated from a sample taken at the beginning of the month and is expressed as a percentage. A lower HbA1c value indicates better blood glucose control, while a higher HbA1c value indicates worse blood glucose control. HbA1c is a measure of long-term blood glucose control, reflecting the average blood glucose level over a period of time. It is calculated from a sample taken at the beginning of the month and is expressed as a percentage. A lower HbA1c value indicates better blood glucose control, while a higher HbA1c value indicates worse blood glucose control. HbA1c is a measure of long-term blood glucose control, reflecting the average blood glucose level over a period of time. It is calculated from a sample taken at the beginning of the month and is expressed as a percentage. A lower HbA1c value indicates better blood glucose control, while a higher HbA1c value indicates worse blood glucose control."
+        }
+      }
+    ],
+    "created": 1794569675,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 217,
+      "prompt_tokens": 71,
+      "total_tokens": 288,
+      "prompt_tokens_details": {
+        "cached_tokens": 53
+      }
+    },
+    "id": "chatcmpl-I6nbk1RxYi9TL56bGLgGDq6LOiYbjHbr",
+    "timings": {
+      "cache_n": 53,
+      "prompt_n": 18,
+      "prompt_ms": 7.394,
+      "prompt_per_token_ms": 0.4107777777777778,
+      "prompt_per_second": 2434.4062753583985,
+      "predicted_n": 217,
+      "predicted_ms": 583.322,
+      "predicted_per_token_ms": 2.7005648148148147,
+      "predicted_per_second": 370.2929085479375
+    }
+  }
+}

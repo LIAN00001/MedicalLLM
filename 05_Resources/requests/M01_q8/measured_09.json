@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 9,
+  "request_id": "MED_RESOURCE_09",
+  "seconds": 0.2195,
+  "prompt_tokens": 57,
+  "completion_tokens": 59,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the rationale for antimicrobial stewardship in hospitals."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Antimicrobial stewardship aims to prevent the overuse and misuse of antibiotics.\n- It focuses on identifying and managing antibiotic resistance.\n- It involves education, surveillance, and intervention to ensure appropriate use of antibiotics.\n- It helps to reduce the risk of antibiotic resistance and improve patient outcomes."
+        }
+      }
+    ],
+    "created": 1794569771,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 59,
+      "prompt_tokens": 57,
+      "total_tokens": 116,
+      "prompt_tokens_details": {
+        "cached_tokens": 42
+      }
+    },
+    "id": "chatcmpl-RnlUmFYFmkn4Zk1UVfJpf9qeuPmbFXFn",
+    "timings": {
+      "cache_n": 42,
+      "prompt_n": 15,
+      "prompt_ms": 6.859,
+      "prompt_per_token_ms": 0.45726666666666665,
+      "prompt_per_second": 2186.907712494533,
+      "predicted_n": 59,
+      "predicted_ms": 203.246,
+      "predicted_per_token_ms": 3.504241379310345,
+      "predicted_per_second": 285.36846973618174
+    }
+  }
+}

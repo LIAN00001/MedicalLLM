@@ -1,0 +1,4 @@
+variant,affected_pairs,max_absolute_pair_change_pp,direction_changes
+g05_native_only,7,0.36363636363634555,1
+g05_historical_recovery,3,0.0909090909091077,2
+g04_targeted_protocol_zero,1,0.18181818181817988,0

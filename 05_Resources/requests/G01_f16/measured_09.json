@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 9,
+  "request_id": "MED_RESOURCE_09",
+  "seconds": 0.6393,
+  "prompt_tokens": 68,
+  "completion_tokens": 119,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the rationale for antimicrobial stewardship in hospitals."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Antimicrobial stewardship aims to prevent the overuse and misuse of antibiotics by identifying and preventing the inappropriate use of antibiotics.\n- It focuses on promoting the appropriate use of antibiotics by educating healthcare providers about the appropriate indications for antibiotic use, the correct dosing, and the duration of treatment.\n- It also involves implementing strategies to reduce the risk of antibiotic resistance by identifying and removing antibiotic-resistant pathogens and by promoting the use of alternative therapies when appropriate.\n- Antimicrobial stewardship is an essential component of infection control and is crucial for ensuring the safety and effectiveness of antibiotic therapy in hospitals."
+        }
+      }
+    ],
+    "created": 1794569683,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 119,
+      "prompt_tokens": 68,
+      "total_tokens": 187,
+      "prompt_tokens_details": {
+        "cached_tokens": 53
+      }
+    },
+    "id": "chatcmpl-LYrdIQUGPoeV6bn34rCj1iFh91mh09b4",
+    "timings": {
+      "cache_n": 53,
+      "prompt_n": 15,
+      "prompt_ms": 7.499,
+      "prompt_per_token_ms": 0.4999333333333333,
+      "prompt_per_second": 2000.2667022269636,
+      "predicted_n": 119,
+      "predicted_ms": 620.749,
+      "predicted_per_token_ms": 5.260584745762712,
+      "predicted_per_second": 190.09293611427483
+    }
+  }
+}

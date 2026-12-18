@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 9,
+  "request_id": "MED_RESOURCE_09",
+  "seconds": 5.0764,
+  "prompt_tokens": 78,
+  "completion_tokens": 171,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the rationale for antimicrobial stewardship in hospitals."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Antimicrobial stewardship programs (ASPs) are essential to combat antimicrobial resistance (AMR), a major global health threat that occurs when bacteria evolve to resist antibiotics, making infections harder to treat and increasing healthcare costs and patient mortality.\n\n- ASPs optimize antimicrobial use by ensuring appropriate selection, dose, duration, and route of administration, which reduces unnecessary antibiotic exposure and slows the emergence of resistant organisms, thereby preserving the effectiveness of existing antibiotics.\n\n- These programs improve patient outcomes by reducing adverse drug reactions, decreasing healthcare-associated infections (HAIs), and lowering hospital-acquired infection rates, which enhances patient safety and satisfaction.\n\n- ASPs also promote cost-effectiveness by reducing unnecessary antibiotic use, decreasing length of hospital stays, and minimizing the need for more expensive, broad-spectrum antibiotics, ultimately saving healthcare systems money while improving quality of care."
+        }
+      }
+    ],
+    "created": 1794570051,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 171,
+      "prompt_tokens": 78,
+      "total_tokens": 249,
+      "prompt_tokens_details": {
+        "cached_tokens": 63
+      }
+    },
+    "id": "chatcmpl-GBOgjJUxwJGqBCYe8QWVoRnR4m8A7faz",
+    "timings": {
+      "cache_n": 63,
+      "prompt_n": 15,
+      "prompt_ms": 45.957,
+      "prompt_per_token_ms": 3.0638,
+      "prompt_per_second": 326.39206214504867,
+      "predicted_n": 171,
+      "predicted_ms": 4983.184,
+      "predicted_per_token_ms": 29.31284705882353,
+      "predicted_per_second": 34.11473467566118
+    }
+  }
+}

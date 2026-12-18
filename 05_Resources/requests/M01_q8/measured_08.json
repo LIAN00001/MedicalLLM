@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 8,
+  "request_id": "MED_RESOURCE_08",
+  "seconds": 0.6744,
+  "prompt_tokens": 56,
+  "completion_tokens": 193,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the relationship between inflammation and atherosclerosis."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Inflammation is a normal immune response that occurs in response to injury or infection.\n- It is a complex process involving the activation of immune cells, the release of inflammatory cytokines, and the recruitment of inflammatory cells to the site of injury.\n- Atherosclerosis is a chronic inflammatory condition that occurs when the intima of blood vessels becomes thickened with plaque, which is composed of cholesterol, fat, and other substances.\n- The inflammation in atherosclerosis is primarily caused by the release of pro-inflammatory cytokines, such as interleukin-6 and tumor necrosis factor-alpha, from immune cells.\n- The accumulation of plaque in the intima of blood vessels leads to the formation of atheroma, which can cause plaque rupture and the release of more cytokines, further inflaming the vessel wall.\n- This cycle of inflammation and plaque formation can lead to the development of atherosclerosis, which is a major risk factor for cardiovascular disease."
+        }
+      }
+    ],
+    "created": 1794569770,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 193,
+      "prompt_tokens": 56,
+      "total_tokens": 249,
+      "prompt_tokens_details": {
+        "cached_tokens": 43
+      }
+    },
+    "id": "chatcmpl-oU0rcshG8mXC6iaHpH6rG83wlMdeAwLI",
+    "timings": {
+      "cache_n": 43,
+      "prompt_n": 13,
+      "prompt_ms": 6.715,
+      "prompt_per_token_ms": 0.5165384615384615,
+      "prompt_per_second": 1935.96425912137,
+      "predicted_n": 193,
+      "predicted_ms": 658.822,
+      "predicted_per_token_ms": 3.4313645833333335,
+      "predicted_per_second": 291.4292479607542
+    }
+  }
+}

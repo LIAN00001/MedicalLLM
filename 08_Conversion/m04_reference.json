@@ -1,0 +1,20 @@
+{
+  "logged_output_link": false,
+  "artifact": "MedResearcher-R1-32B-BF16.gguf",
+  "converter_build": "UNVERIFIED",
+  "matching_success_text_hints": 0,
+  "matching_outfile_hints": 0,
+  "output_type_hints": [],
+  "bytes": 65535967328,
+  "gguf_version": 3,
+  "tensors": 771,
+  "data_offset": 5976160,
+  "layout_sha256": "d1605c06ec65da85486f66b6204bacc8e076d3160707e08f1d7caae8f13a23cf",
+  "general.architecture": "qwen2",
+  "general.file_type": 32,
+  "general.quantization_version": 2,
+  "scope": "GGUF header and tensor directory only. No full payload hash.",
+  "source_index_sha256": "096271ada3c6a00a1ee08e1d6122291d2a61643201c19c73aa3bf3904a936449",
+  "indexed_shards": 14,
+  "present_shards": 0
+}

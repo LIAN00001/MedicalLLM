@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 7,
+  "request_id": "MED_RESOURCE_07",
+  "seconds": 0.3968,
+  "prompt_tokens": 54,
+  "completion_tokens": 111,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how vaccination generates adaptive immune memory."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Vaccination stimulates the immune system to produce antibodies that recognize and neutralize the pathogen.\n- These antibodies are specific to the pathogen and can be used to fight the infection when the pathogen reappears.\n- The adaptive immune memory allows the immune system to quickly recognize and respond to the pathogen, reducing the severity of the infection.\n- Vaccination also stimulates the production of T cells that can recognize and destroy the pathogen directly.\n- This adaptive immune memory helps the body to mount a more effective and rapid response to future infections."
+        }
+      }
+    ],
+    "created": 1794569770,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 111,
+      "prompt_tokens": 54,
+      "total_tokens": 165,
+      "prompt_tokens_details": {
+        "cached_tokens": 42
+      }
+    },
+    "id": "chatcmpl-Za4VaCS6Cpmt3LdeciFgagnXVPSFxTP1",
+    "timings": {
+      "cache_n": 42,
+      "prompt_n": 12,
+      "prompt_ms": 7.169,
+      "prompt_per_token_ms": 0.5974166666666666,
+      "prompt_per_second": 1673.8736225414982,
+      "predicted_n": 111,
+      "predicted_ms": 382.907,
+      "predicted_per_token_ms": 3.4809727272727273,
+      "predicted_per_second": 287.2760226373506
+    }
+  }
+}

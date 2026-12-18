@@ -1,0 +1,104 @@
+{
+  "input_sha256": {
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/MANIFEST.json": "1a2b4ca9aa0049f3c1a85ea18fa2a91619ab09f82a7d30f4b3ff66a9c681a328",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/run_r1.py": "d6e4792269516077fe6ad991d2fb39fce9e1b21108b85a2cf97ce8e8591aade3",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_CANDIDATE_SCORES_260960.jsonl": "5ae2f36edb6e6e9b89aebeb4aa16dd01f304f61483506566db33f961bd682567",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_CANDIDATE_CELLS_200.csv": "679cb95fb7c858e63a48034a5fe52caf57276345f14eab73f3a7e569e8f62cd7",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_CANDIDATE_PAIRS_150.csv": "3a4f8cda3616bdfb2c2ff284e2c1eb3221add3a20dbf7482f294be9dc9481410",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/REASONING_MODE_ESTIMATES.csv": "492326bc4999eccbb928e8f29588e111316c5304aeb3da968b610c25735e59c4",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/REASONING_MODE_ESTIMATES_BY_CELL.csv": "fcfa4fd8a373ab2afe3147b34a44ac1ff46a3628239ce8ac39edb6a218d2ab10",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/HEALTHBENCH_SIGNED_SCORE_AUDIT.json": "a3fc113046507a6dace0ee9ebe7f47f147987d02d49b6ee62c9bb6f7c42a20af",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/G05_NR3_SCORE_CHANGES_28.json": "ee6adce3c6d8fdf712612e02b6c5b171eb6606a678200f348c08a2e9f4a9dbc9",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/G04_TARGETED_POLICY_REVIEW_20.json": "190af8f619559d10eaf6715d2cf5d674f458a4ed9e52830ea4c7bb86b473f607",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_POLICY_CANDIDATE.json": "8be7435084ebdcb7b2f884a83ab3951dd47662d8958f3b48d1269f8f537d9586",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_REASONING_ANALYSIS_POLICY.json": "92ce399c785dfce05221552466847d9c076016dddd21624441832180194b130d",
+    "/home/admin01/下载/quant_med_llm/ANOMALY_AUDIT_20261124/CTRL_4_NR4_FINAL_V1/FINAL_REASONING_ANALYSIS_CELLS_200.csv": "23000b8e9c474d31fd8891fe8db5b2d9f1056ab5b067308b4aaf01f3508f207e"
+  },
+  "output_sha256": {
+    "run.py": "cd3b1e03d8819177e903660300a9f5ae7c99de667a89f87dfd5d3bfcedbd70be",
+    "run_r1.py": "76128c408eaf7f1ef37fc9c20e495241e5dfbadc73c0290a3153f570eaa09cb9",
+    "BENCHMARK_SCORES_200.csv": "d3a645b119cebb7942e81828fa264b978b8a86437036a2ee6bf05f2839eadaaf",
+    "PAIRED_STATISTICS_150.csv": "3ba79a0aeeca1d79623ea1e6955c7f8fed83efd9c0a8a4afc4866ce6d32c4886",
+    "MODEL_MACRO_SCORES_40.csv": "18ba0af8018ed2d6cd96477a83e272d66afa1895fd04461a6c4098d495537199",
+    "PRECISION_SUMMARY_4.csv": "88e5210cd6bd271b225dd0957adfe247d6893d6befb9922e6e8d2c7856c74022",
+    "PROTOCOL_SENSITIVITY_PAIRS_150.csv": "18cb9256609ee10de9a586bb154a417ccd60ce19981ce5d0a491de1c564b51af",
+    "PROTOCOL_SENSITIVITY_SUMMARY.csv": "b47d4e860b0aa28664e334d4f1d4300d78730b801e681c4f28b04206c4e8b649",
+    "SUMMARY.json": "061b17cc1c5c638cc0559c7d7d0b53163ba72041088ffca34c4828c5713f5549"
+  },
+  "summary": {
+    "records": 260960,
+    "cells": 200,
+    "pairs": 150,
+    "model_configs": 40,
+    "bootstrap_draws_per_pair": 1000,
+    "randomization_draws": 9999,
+    "seed": 42,
+    "holm_family_size": 150,
+    "significance_counts": {
+      "NOT_SIGNIFICANT": 104,
+      "INCREASE": 8,
+      "DECREASE": 38
+    },
+    "raw_positive_pairs": 48,
+    "raw_negative_pairs": 87,
+    "equal_score_pairs": 15,
+    "undefined_retention_pairs": 15,
+    "precision_summary": [
+      {
+        "precision": "reference",
+        "models": 10,
+        "mean_macro_pct": 24.129878055924262,
+        "median_macro_pct": 25.929912942301733,
+        "mean_model_macro_retention_pct": 100.0
+      },
+      {
+        "precision": "q8",
+        "models": 10,
+        "mean_macro_pct": 22.806001534681407,
+        "median_macro_pct": 19.99110972497672,
+        "mean_model_macro_retention_pct": 95.28485920846576
+      },
+      {
+        "precision": "q4",
+        "models": 10,
+        "mean_macro_pct": 23.11276218870556,
+        "median_macro_pct": 20.352074877321183,
+        "mean_model_macro_retention_pct": 100.92067120647042
+      },
+      {
+        "precision": "q2",
+        "models": 10,
+        "mean_macro_pct": 20.442958953949653,
+        "median_macro_pct": 18.788895013374795,
+        "mean_model_macro_retention_pct": 84.57058643700121
+      }
+    ],
+    "sensitivity_summary": [
+      {
+        "variant": "g05_native_only",
+        "affected_pairs": 7,
+        "max_absolute_pair_change_pp": 0.36363636363634555,
+        "direction_changes": 1
+      },
+      {
+        "variant": "g05_historical_recovery",
+        "affected_pairs": 3,
+        "max_absolute_pair_change_pp": 0.0909090909091077,
+        "direction_changes": 2
+      },
+      {
+        "variant": "g04_targeted_protocol_zero",
+        "affected_pairs": 1,
+        "max_absolute_pair_change_pp": 0.18181818181817988,
+        "direction_changes": 0
+      }
+    ],
+    "primary_candidate": "recovery_inclusive",
+    "global_score_policy_approved": false,
+    "reasoning_classification_approved": true,
+    "macro_equal_benchmark_weight": true,
+    "canonical_modified": false,
+    "authority_modified": false,
+    "activated": false
+  }
+}

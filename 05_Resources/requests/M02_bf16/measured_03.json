@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 3,
+  "request_id": "MED_RESOURCE_03",
+  "seconds": 3.4245,
+  "prompt_tokens": 67,
+  "completion_tokens": 162,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the difference between sensitivity and specificity in diagnostic testing."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Sensitivity refers to the ability of a test to correctly identify those who have a disease, also known as true positives. A highly sensitive test will have a low false negative rate, meaning it is less likely to miss someone who has the disease. Specificity, on the other hand, refers to the ability of a test to correctly identify those who do not have the disease, also known as true negatives. A highly specific test will have a low false positive rate, meaning it is less likely to incorrectly diagnose someone who does not have the disease. Both sensitivity and specificity are important in determining the overall accuracy of a diagnostic test. However, they are not the only factors to consider, as other factors such as positive and negative predictive values, prevalence, and likelihood ratios can also influence the interpretation of test results."
+        }
+      }
+    ],
+    "created": 1794569805,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/Llama-3-Physician-8B-Instruct-GGUF/Llama-3-Physician-8B-Instruct.f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 67,
+      "total_tokens": 229,
+      "prompt_tokens_details": {
+        "cached_tokens": 66
+      }
+    },
+    "id": "chatcmpl-SBlmMR6PzF3Tf4nXoAMgRnPkQDHwlMR3",
+    "timings": {
+      "cache_n": 66,
+      "prompt_n": 1,
+      "prompt_ms": 21.98,
+      "prompt_per_token_ms": 21.98,
+      "prompt_per_second": 45.49590536851683,
+      "predicted_n": 162,
+      "predicted_ms": 3393.223,
+      "predicted_per_token_ms": 21.075919254658384,
+      "predicted_per_second": 47.447515238462074
+    }
+  }
+}

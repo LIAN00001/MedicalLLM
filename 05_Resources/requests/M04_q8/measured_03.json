@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 3,
+  "request_id": "MED_RESOURCE_03",
+  "seconds": 8.7191,
+  "prompt_tokens": 78,
+  "completion_tokens": 176,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the difference between sensitivity and specificity in diagnostic testing."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Sensitivity measures a test's ability to correctly identify those with the disease (true positives), expressed as the proportion of actual positives that are correctly identified. A highly sensitive test minimizes false negatives, ensuring few cases are missed.\n\n- Specificity measures a test's ability to correctly identify those without the disease (true negatives), expressed as the proportion of actual negatives that are correctly identified. A highly specific test minimizes false positives, ensuring few healthy individuals are incorrectly diagnosed.\n\n- Sensitivity focuses on reducing false negatives, while specificity focuses on reducing false positives. Both are crucial but may be prioritized differently depending on the disease's severity and consequences of misdiagnosis.\n\n- In practice, tests often balance sensitivity and specificity; increasing one may decrease the other. The choice of test depends on clinical context, disease prevalence, and the relative risks of false positives vs. false negatives."
+        }
+      }
+    ],
+    "created": 1794570099,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 176,
+      "prompt_tokens": 78,
+      "total_tokens": 254,
+      "prompt_tokens_details": {
+        "cached_tokens": 77
+      }
+    },
+    "id": "chatcmpl-eEEZbHisUbfgsDbuR6IH5Q6yTrLouAx8",
+    "timings": {
+      "cache_n": 77,
+      "prompt_n": 1,
+      "prompt_ms": 51.336,
+      "prompt_per_token_ms": 51.336,
+      "prompt_per_second": 19.479507558048933,
+      "predicted_n": 176,
+      "predicted_ms": 8607.354,
+      "predicted_per_token_ms": 49.18488,
+      "predicted_per_second": 20.331451454186737
+    }
+  }
+}

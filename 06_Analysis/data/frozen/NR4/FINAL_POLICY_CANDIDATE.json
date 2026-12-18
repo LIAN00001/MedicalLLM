@@ -1,0 +1,23 @@
+{
+  "main_candidate": "RECOVERY_INCLUSIVE_CONTENT_SCORING",
+  "healthbench_policy": "PRESERVE_SIGNED_ITEM_SCORES_CLIP_CELL_MEAN",
+  "healthbench_score_changes": 0,
+  "g05_recovery_records": 137,
+  "g05_new_correct": 28,
+  "g05_historical_correct": 27,
+  "g05_native_correct": 0,
+  "g05_length_records": 10,
+  "g05_length_correct": 0,
+  "g04_off_declarations": 3414,
+  "g04_targeted_protocol_review": 20,
+  "g04_targeted_zero_variant": 19,
+  "g04_targeted_zero_variant_score_changes": 2,
+  "historical_protocol_equivalence_proven": false,
+  "historical_reasoning_estimates_are_not_verified_effective_modes": true,
+  "medcalc_full_strict_policy_available": false,
+  "historical_token_budget_differences_present": true,
+  "additional_generation_planned": 0,
+  "policy_approved": false,
+  "activated": false,
+  "publication_ready": false
+}

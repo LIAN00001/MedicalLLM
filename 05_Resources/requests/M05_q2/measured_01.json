@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 0.9168,
+  "prompt_tokens": 65,
+  "completion_tokens": 136,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/下载/quant_med_llm/models/M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-no-mtp-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- HbA1c is formed by the non-enzymatic glycation of hemoglobin, where glucose molecules bind to hemoglobin in proportion to their blood concentration.\n- The level of HbA1c reflects the average blood glucose over the preceding 2 to 3 months, providing a long-term view of glycemic control.\n- Higher HbA1c values indicate higher average blood glucose levels, while lower values suggest better glucose control.\n- HbA1c is used to diagnose diabetes and monitor treatment efficacy, with values above 6.5% indicating diabetes and values above 7.0% suggesting suboptimal control."
+        }
+      }
+    ],
+    "created": 1794570063,
+    "model": "/home/admin01/下载/quant_med_llm/models/M05_ClinSeek-35B-A3B/q2/ClinSeek-35B-A3B-no-mtp-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 136,
+      "prompt_tokens": 65,
+      "total_tokens": 201,
+      "prompt_tokens_details": {
+        "cached_tokens": 61
+      }
+    },
+    "id": "chatcmpl-eyC6zM9mWzTgN8aI55G1dJvouuDnQi2B",
+    "timings": {
+      "cache_n": 61,
+      "prompt_n": 4,
+      "prompt_ms": 69.507,
+      "prompt_per_token_ms": 17.37675,
+      "prompt_per_second": 57.54816061691628,
+      "predicted_n": 136,
+      "predicted_ms": 755.056,
+      "predicted_per_token_ms": 5.593007407407407,
+      "predicted_per_second": 178.79468542730606
+    }
+  }
+}

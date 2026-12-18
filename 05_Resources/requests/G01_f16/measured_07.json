@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 7,
+  "request_id": "MED_RESOURCE_07",
+  "seconds": 0.6638,
+  "prompt_tokens": 65,
+  "completion_tokens": 116,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how vaccination generates adaptive immune memory."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Vaccination stimulates the immune system to produce specific antibodies that recognize and neutralize the pathogen.\n- These antibodies are stored in the body as memory cells, which can quickly react to the same pathogen if it enters the body again.\n- This adaptive immune memory helps the body fight off future infections more effectively.\n- Vaccination also stimulates the production of T cells, which can recognize and destroy infected cells before they can cause harm.\n- The combination of antibodies and T cells together form a more robust immune response, which is crucial for long-term protection against the pathogen."
+        }
+      }
+    ],
+    "created": 1794569682,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 116,
+      "prompt_tokens": 65,
+      "total_tokens": 181,
+      "prompt_tokens_details": {
+        "cached_tokens": 53
+      }
+    },
+    "id": "chatcmpl-roxIajuL91U8NAWR4SYPy3T3rluYcBxF",
+    "timings": {
+      "cache_n": 53,
+      "prompt_n": 12,
+      "prompt_ms": 19.791,
+      "prompt_per_token_ms": 1.64925,
+      "prompt_per_second": 606.3362134303471,
+      "predicted_n": 116,
+      "predicted_ms": 633.916,
+      "predicted_per_token_ms": 5.512313043478262,
+      "predicted_per_second": 181.41204828399978
+    }
+  }
+}

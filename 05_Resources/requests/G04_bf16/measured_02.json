@@ -1,0 +1,62 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 13.9564,
+  "prompt_tokens": 64,
+  "completion_tokens": 1274,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/mnt/g04_archive/quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-bf16/nvidia_Nemotron-3-Nano-30B-A3B-bf16-00001-of-00002.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Baroreceptor reflex: Stretch‑sensitive carotid sinus and aortic arch receptors detect arterial pressure changes, sending signals via glossopharyngeal and vagus nerves to the medulla, which adjusts sympathetic and parasympathetic outflow to maintain stable perfusion.  \n\n- Renin‑angiotensin‑aldosterone system: Kidney juxtaglomerular cells release renin in response to low perfusion pressure, leading to angiotensin II formation, vasoconstriction, and aldosterone‑mediated sodium‑water retention, raising blood volume and pressure.  \n\n- Cardiac output modulation: Stroke volume and heart rate are altered by sympathetic and parasympathetic inputs, as well as intrinsic myogenic responses, allowing rapid adjustments to meet metabolic demands and maintain arterial pressure.  \n\n- Vascular tone regulation: Endothelial cells release nitric oxide and prostacyclin to cause vasodilation, while smooth muscle cells contract in response to endothelin, angiotensin II, and sympathetic signaling, fine‑tuning peripheral resistance.",
+          "reasoning_content": "We need to answer: \"Describe the main physiological mechanisms regulating blood pressure.\" Provide four concise bullet points, totaling approximately 100 to 140 words. No intro or conclusion. So just four bullet points, each bullet point likely a sentence or short phrase. Must be concise, total words 100-140. Let's craft four bullet points, each maybe ~25-35 words, total ~100-140. Let's count.\n\nBullet 1: \"Baroreceptor reflex: Stretch-sensitive carotid sinus and aortic arch receptors detect arterial pressure changes, sending signals via glossopharyngeal and vagus nerves to the medulla, which adjusts sympathetic and parasympathetic outflow to maintain stable perfusion.\"\n\nCount words: Baroreceptor(1) reflex:(2) Stretch-sensitive(3) carotid(4) sinus(5) and(6) aortic(7) arch(8) receptors(9) detect(10) arterial(11) pressure(12) changes,(13) sending(14) signals(15) via(16) glossopharyngeal(17) and(18) vagus(19) nerves(20) to(21) the(22) medulla,(23) which(24) adjusts(25) sympathetic(26) and(27) parasympathetic(28) outflow(29) to(30) maintain(31) stable(32) perfusion.(33) That's 33 words.\n\nBullet 2: \"Renin‑angiotensin‑aldosterone system: Kidney juxtaglomerular cells release renin in response to low perfusion pressure, leading to angiotensin II formation, vasoconstriction, and aldosterone‑mediated sodium‑water retention, raising blood volume and pressure.\"\n\nCount words: Renin‑angiotensin‑aldosterone(1) system:(2) Kidney(3) juxtaglomerular(4) cells(5) release(6) renin(7) in(8) response(9) to(10) low(11) perfusion(12) pressure,(13) leading(14) to(15) angiotensin(16) II(17) formation,(18) vasoconstriction,(19) and(20) aldosterone‑mediated(21) sodium‑water(22) retention,(23) raising(24) blood(25) volume(26) and(27) pressure.(28) That's 28 words.\n\nBullet 3: \"Cardiac output modulation: Stroke volume and heart rate are altered by sympathetic and parasympathetic inputs, as well as intrinsic myogenic responses, allowing rapid adjustments to meet metabolic demands and maintain arterial pressure.\"\n\nCount words: Cardiac(1) output(2) modulation:(3) Stroke(4) volume(5) and(6) heart(7) rate(8) are(9) altered(10) by(11) sympathetic(12) and(13) parasympathetic(14) inputs,(15) as(16) well(17) as(18) intrinsic(19) myogenic(20) responses,(21) allowing(22) rapid(23) adjustments(24) to(25) meet(26) metabolic(27) demands(28) and(29) maintain(30) arterial(31) pressure.(32) That's 32 words.\n\nBullet 4: \"Vascular tone regulation: Endothelial cells release nitric oxide and prostacyclin to cause vasodilation, while smooth muscle cells contract in response to endothelin, angiotensin II, and sympathetic signaling, fine‑tuning peripheral resistance.\"\n\nCount words: Vascular(1) tone(2) regulation:(3) Endothelial(4) cells(5) release(6) nitric(7) oxide(8) and(9) prostacyclin(10) to(11) cause(12) vasodilation,(13) while(14) smooth(15) muscle(16) cells(17) contract(18) in(19) response(20) to(21) endothelin,(22) angiotensin(23) II,(24) and(25) sympathetic(26) signaling,(27) fine‑tuning(28) peripheral(29) resistance.(30) That's 30 words.\n\nNow total words: 33+28+32+30 = 123 words. That's within 100-140. Provide four concise bullet points. No intro or conclusion. Just bullet points. Ensure bullet points are concise but we have them. Provide as bullet list. Use hyphens or asterisks? Probably hyphens. Provide exactly four bullet points. No extra text. Let's output.\n"
+        }
+      }
+    ],
+    "created": 1794558824,
+    "model": "/mnt/g04_archive/quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-bf16/nvidia_Nemotron-3-Nano-30B-A3B-bf16-00001-of-00002.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1274,
+      "prompt_tokens": 64,
+      "total_tokens": 1338,
+      "prompt_tokens_details": {
+        "cached_tokens": 5
+      }
+    },
+    "id": "chatcmpl-d71FC2QVmOAbeDkh2JP0n0x3SpuyFFQi",
+    "timings": {
+      "cache_n": 5,
+      "prompt_n": 59,
+      "prompt_ms": 128.019,
+      "prompt_per_token_ms": 2.169813559322034,
+      "prompt_per_second": 460.869089744491,
+      "predicted_n": 1274,
+      "predicted_ms": 13824.103,
+      "predicted_per_token_ms": 10.859468185388845,
+      "predicted_per_second": 92.085540739967
+    }
+  }
+}

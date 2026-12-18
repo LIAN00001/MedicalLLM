@@ -1,0 +1,62 @@
+{
+  "type": "measured",
+  "index": 2,
+  "request_id": "MED_RESOURCE_02",
+  "seconds": 8.095,
+  "prompt_tokens": 64,
+  "completion_tokens": 1217,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/mnt/g04_archive/quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the main physiological mechanisms regulating blood pressure."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Baroreceptor reflex: Stretch‑sensitive carotid sinus and aortic arch receptors detect arterial pressure changes and trigger autonomic adjustments (increase or decrease sympathetic/parasympathetic outflow) to restore baseline pressure.  \n\n- Renin‑angiotensin‑aldosterone system (RAAS): Kidney juxtaglomerular cells release renin in response to low perfusion, leading to angiotensin II formation, vasoconstriction, aldosterone secretion, and sodium‑water retention that raise blood volume and pressure.  \n\n- Cardiac output modulation: Stroke volume and heart rate are adjusted by sympathetic and parasympathetic inputs, as well as intrinsic myogenic responses, to match the heart's pumping capacity to peripheral resistance demands.  \n\n- Vascular tone regulation: Endothelial‑derived nitric oxide, endothelin, and smooth‑muscle calcium signaling alter arterial diameter, while myogenic and metabolic mechanisms fine‑tune resistance vessel caliber to maintain perfusion pressure.",
+          "reasoning_content": "We need to answer: \"Describe the main physiological mechanisms regulating blood pressure.\" Provide four concise bullet points, totaling approximately 100 to 140 words. No intro or conclusion. So just four bullet points, each bullet point likely a sentence or short phrase. Must be concise, total words 100-140. Let's craft four bullet points, each maybe ~25-35 words, total ~100-140. Let's count.\n\nBullet 1: \"Baroreceptor reflex: Stretch-sensitive carotid sinus and aortic arch receptors detect arterial pressure changes and trigger autonomic adjustments (increase or decrease sympathetic/parasympathetic outflow) to restore baseline pressure.\"\n\nCount words: Baroreceptor(1) reflex:(2) Stretch-sensitive(3) carotid(4) sinus(5) and(6) aortic(7) arch(8) receptors(9) detect(10) arterial(11) pressure(12) changes(13) and(14) trigger(15) autonomic(16) adjustments(17) (increase(18) or(19) decrease(20) sympathetic/parasympathetic(21) outflow)(22) to(23) restore(24) baseline(25) pressure(26). That's 26 words.\n\nBullet 2: \"Renin‑angiotensin‑aldosterone system (RAAS): Kidney juxtaglomerular cells release renin in response to low perfusion, leading to angiotensin II formation, vasoconstriction, aldosterone secretion, and sodium‑water retention that raise blood volume and pressure.\"\n\nCount words: Renin‑angiotensin‑aldosterone(1) system(2) (RAAS):(3) Kidney(4) juxtaglomerular(5) cells(6) release(7) renin(8) in(9) response(10) to(11) low(12) perfusion,(13) leading(14) to(15) angiotensin(16) II(17) formation,(18) vasoconstriction,(19) aldosterone(20) secretion,(21) and(22) sodium‑water(23) retention(24) that(25) raise(26) blood(27) volume(28) and(29) pressure(30). That's 30 words.\n\nBullet 3: \"Cardiac output modulation: Stroke volume and heart rate are adjusted by sympathetic and parasympathetic inputs, as well as intrinsic myogenic responses, to match the heart's pumping capacity to peripheral resistance demands.\"\n\nCount words: Cardiac(1) output(2) modulation:(3) Stroke(4) volume(5) and(6) heart(7) rate(8) are(9) adjusted(10) by(11) sympathetic(12) and(13) parasympathetic(14) inputs,(15) as(16) well(17) as(18) intrinsic(19) myogenic(20) responses,(21) to(22) match(23) the(24) heart's(25) pumping(26) capacity(27) to(28) peripheral(29) resistance(30) demands(31). That's 31 words.\n\nBullet 4: \"Vascular tone regulation: Endothelial-derived nitric oxide, endothelin, and smooth‑muscle calcium signaling alter arterial diameter, while myogenic and metabolic mechanisms fine‑tune resistance vessel caliber to maintain perfusion pressure.\"\n\nCount words: Vascular(1) tone(2) regulation:(3) Endothelial-derived(4) nitric(5) oxide,(6) endothelin,(7) and(8) smooth‑muscle(9) calcium(10) signaling(11) alter(12) arterial(13) diameter,(14) while(15) myogenic(16) and(17) metabolic(18) mechanisms(19) fine‑tune(20) resistance(21) vessel(22) caliber(23) to(24) maintain(25) perfusion(26) pressure(27). That's 27 words.\n\nNow total words: 26+30+31+27 = 114 words. That's within 100-140. Provide four concise bullet points. No intro or conclusion. Just bullet points. Ensure bullet points are concise but we have them. Provide as bullet list. Use hyphens or asterisks? Probably hyphens. Provide exactly four bullet points. No extra text. Let's output.\n"
+        }
+      }
+    ],
+    "created": 1794559999,
+    "model": "/mnt/g04_archive/quant_med_llm_models/G04_BARTOWSKI_CLEAN_SET/nvidia_Nemotron-3-Nano-30B-A3B-Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1217,
+      "prompt_tokens": 64,
+      "total_tokens": 1281,
+      "prompt_tokens_details": {
+        "cached_tokens": 5
+      }
+    },
+    "id": "chatcmpl-LS3aUkxA5pmjKTMS8TjZDdw9kmPpTP7M",
+    "timings": {
+      "cache_n": 5,
+      "prompt_n": 59,
+      "prompt_ms": 95.706,
+      "prompt_per_token_ms": 1.622135593220339,
+      "prompt_per_second": 616.4712766179758,
+      "predicted_n": 1217,
+      "predicted_ms": 7996.636,
+      "predicted_per_token_ms": 6.576180921052632,
+      "predicted_per_second": 152.0639428879844
+    }
+  }
+}

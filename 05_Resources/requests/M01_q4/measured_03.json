@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 3,
+  "request_id": "MED_RESOURCE_03",
+  "seconds": 0.1703,
+  "prompt_tokens": 57,
+  "completion_tokens": 60,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the difference between sensitivity and specificity in diagnostic testing."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Sensitivity measures the proportion of true positives among all positive test results.\n- Specificity measures the proportion of true negatives among all negative test results.\n- Sensitivity is the test's ability to correctly identify those with the condition, while specificity is its ability to correctly identify those without the condition."
+        }
+      }
+    ],
+    "created": 1794569762,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 60,
+      "prompt_tokens": 57,
+      "total_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 56
+      }
+    },
+    "id": "chatcmpl-1uGDsLxlw1LHB8fKS8DoYbGma1m3bbpU",
+    "timings": {
+      "cache_n": 56,
+      "prompt_n": 1,
+      "prompt_ms": 2.795,
+      "prompt_per_token_ms": 2.795,
+      "prompt_per_second": 357.78175313059035,
+      "predicted_n": 60,
+      "predicted_ms": 157.848,
+      "predicted_per_token_ms": 2.675389830508475,
+      "predicted_per_second": 373.7773047488723
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "configurations": 40,
+  "benchmark_cells": 200,
+  "figure4_panels": 4,
+  "objectives": {
+    "memory": [
+      [
+        "quality_pct",
+        -1
+      ],
+      [
+        "max_single_gpu_peak_mib",
+        1
+      ]
+    ],
+    "gpu_seconds": [
+      [
+        "quality_pct",
+        -1
+      ],
+      [
+        "gpu_seconds_per_request_proxy",
+        1
+      ]
+    ],
+    "latency": [
+      [
+        "quality_pct",
+        -1
+      ],
+      [
+        "mean_observed_latency_sec",
+        1
+      ]
+    ],
+    "throughput": [
+      [
+        "quality_pct",
+        -1
+      ],
+      [
+        "observed_completion_tokens_per_sec",
+        -1
+      ]
+    ],
+    "four_objective": [
+      [
+        "quality_pct",
+        -1
+      ],
+      [
+        "gpu_count",
+        1
+      ],
+      [
+        "max_single_gpu_peak_mib",
+        1
+      ],
+      [
+        "gpu_seconds_per_request_proxy",
+        1
+      ]
+    ]
+  },
+  "macro_variant_rows": 160,
+  "scenarios": 50,
+  "scenario_grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+  "scenario_source_paths": [
+    "/home/admin01/下载/quant_med_llm/results/_FINAL_AUTHORITY/MEDICAL_LLM_FINAL_20261124_V1/Statistics/3D/DEPLOYMENT_SCENARIO_BUDGETS_50.csv"
+  ],
+  "historical_grid_provenance_fully_verified": false,
+  "deployment_variant_rows": 200,
+  "deployment_summary": [
+    {
+      "variant": "recovery_inclusive",
+      "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+      "scenarios": 50,
+      "feasible_scenarios": 50,
+      "infeasible_scenarios": 0,
+      "unique_nonempty_feasible_sets": 26,
+      "selection_changed": 38,
+      "family_changed": 11,
+      "precision_changed": 34,
+      "positive_gain_scenarios": 38,
+      "mean_gain_pp": 3.254587046846855,
+      "median_gain_pp": 1.8924045960545932,
+      "maximum_gain_pp": 10.127586084517105,
+      "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+      "unique_feasible_set_selection_changes": 20,
+      "prospective_validation": false
+    },
+    {
+      "variant": "g05_native_only",
+      "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+      "scenarios": 50,
+      "feasible_scenarios": 50,
+      "infeasible_scenarios": 0,
+      "unique_nonempty_feasible_sets": 26,
+      "selection_changed": 38,
+      "family_changed": 11,
+      "precision_changed": 34,
+      "positive_gain_scenarios": 38,
+      "mean_gain_pp": 3.266370184344279,
+      "median_gain_pp": 1.9569582963225827,
+      "maximum_gain_pp": 10.127586084517105,
+      "unique_feasible_set_mean_gain_pp": 3.733658465190875,
+      "unique_feasible_set_selection_changes": 20,
+      "prospective_validation": false
+    },
+    {
+      "variant": "g05_historical_recovery",
+      "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+      "scenarios": 50,
+      "feasible_scenarios": 50,
+      "infeasible_scenarios": 0,
+      "unique_nonempty_feasible_sets": 26,
+      "selection_changed": 38,
+      "family_changed": 11,
+      "precision_changed": 34,
+      "positive_gain_scenarios": 38,
+      "mean_gain_pp": 3.254587046846855,
+      "median_gain_pp": 1.8924045960545932,
+      "maximum_gain_pp": 10.127586084517105,
+      "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+      "unique_feasible_set_selection_changes": 20,
+      "prospective_validation": false
+    },
+    {
+      "variant": "g04_targeted_protocol_zero",
+      "grid_source": "NEW_EXPLORATORY_50_BUDGET_GRID",
+      "scenarios": 50,
+      "feasible_scenarios": 50,
+      "infeasible_scenarios": 0,
+      "unique_nonempty_feasible_sets": 26,
+      "selection_changed": 38,
+      "family_changed": 11,
+      "precision_changed": 34,
+      "positive_gain_scenarios": 38,
+      "mean_gain_pp": 3.254587046846855,
+      "median_gain_pp": 1.8924045960545932,
+      "maximum_gain_pp": 10.127586084517105,
+      "unique_feasible_set_mean_gain_pp": 3.7159642546395206,
+      "unique_feasible_set_selection_changes": 20,
+      "prospective_validation": false
+    }
+  ],
+  "mixed_backend_pareto": "EXPLORATORY_ONLY",
+  "memory_is_minimum_required": false,
+  "cost_is_monetary": false,
+  "resource_probes_match_all_clinical_requests": false,
+  "deployment_selection_evaluated_out_of_sample": false,
+  "global_score_policy_approved": false,
+  "canonical_modified": false,
+  "authority_modified": false,
+  "activated": false
+}

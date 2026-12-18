@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 9,
+  "request_id": "MED_RESOURCE_09",
+  "seconds": 1.0091,
+  "prompt_tokens": 62,
+  "completion_tokens": 115,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain the rationale for antimicrobial stewardship in hospitals."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- **Combating antimicrobial resistance**: Overuse and misuse of antibiotics accelerate the emergence of resistant organisms, threatening treatment efficacy and patient safety.\n- **Improving patient outcomes**: Stewardship ensures the right drug, dose, and duration, reducing adverse effects and optimizing therapeutic success.\n- **Reducing healthcare costs**: Appropriate antibiotic use lowers drug expenses, shortens hospital stays, and decreases the burden of resistant infections.\n- **Preserving antibiotic efficacy**: Stewardship protects the long-term utility of existing antibiotics, ensuring they remain effective for future patients."
+        }
+      }
+    ],
+    "created": 1794570104,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 62,
+      "total_tokens": 177,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-8EJ4OfxAUReDCVpCY62OVUC2DZkSq7vp",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 62,
+      "prompt_ms": 74.489,
+      "prompt_per_token_ms": 1.2014354838709678,
+      "prompt_per_second": 832.3376605941817,
+      "predicted_n": 115,
+      "predicted_ms": 861.63,
+      "predicted_per_token_ms": 7.558157894736842,
+      "predicted_per_second": 132.30737091326904
+    }
+  }
+}

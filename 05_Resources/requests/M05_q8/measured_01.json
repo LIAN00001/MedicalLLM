@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 1.1262,
+  "prompt_tokens": 65,
+  "completion_tokens": 132,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- HbA1c measures the percentage of hemoglobin in red blood cells that has glucose attached, reflecting average blood glucose over the past 2-3 months.\n- Red blood cells have a lifespan of approximately 120 days; as they circulate, glucose non-enzymatically binds to hemoglobin, creating glycated hemoglobin.\n- The higher the blood glucose levels, the more hemoglobin becomes glycated, providing a stable, long-term indicator of glycemic control.\n- Unlike daily glucose readings, HbA1c is not affected by short-term fluctuations, making it a reliable marker for assessing diabetes management."
+        }
+      }
+    ],
+    "created": 1794570094,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 132,
+      "prompt_tokens": 65,
+      "total_tokens": 197,
+      "prompt_tokens_details": {
+        "cached_tokens": 61
+      }
+    },
+    "id": "chatcmpl-MXlLk04uo4ixKu2XV4qrrdY6zlGat5Rs",
+    "timings": {
+      "cache_n": 61,
+      "prompt_n": 4,
+      "prompt_ms": 55.558,
+      "prompt_per_token_ms": 13.8895,
+      "prompt_per_second": 71.99683213938587,
+      "predicted_n": 132,
+      "predicted_ms": 988.254,
+      "predicted_per_token_ms": 7.543923664122137,
+      "predicted_per_second": 132.5570146946028
+    }
+  }
+}

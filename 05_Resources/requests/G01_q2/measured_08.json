@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 8,
+  "request_id": "MED_RESOURCE_08",
+  "seconds": 5.7477,
+  "prompt_tokens": 67,
+  "completion_tokens": 2265,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the relationship between inflammation and atherosclerosis."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Inflammation is a normal body response to injury or infection.\n2. It is characterized by the presence of white blood cells, platelets, and other cells in the blood.\n3. Inflammation can lead to plaque formation on the arterial walls.\n4. This plaque can become calcified, leading to atherosclerosis.\n5. Atherosclerosis is a condition where the arteries become narrowed or clogged with plaque.\n6. This can lead to a blockage of blood flow, causing heart attacks or stroke.\n7. It can also lead to atherosclerosis in the veins, leading to varicose veins.\n8. It can also lead to atherosclerosis in the arteries of the brain, leading to stroke.\n9. It can also lead to atherosclerosis in the arteries of the heart, leading to heart failure.\n10. It can also lead to atherosclerosis in the arteries of the legs, leading to leg pain.\n11. It can also lead to atherosclerosis in the arteries of the arms, leading to arm pain.\n12. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n13. It can also lead to atherosclerosis in the arteries of the abdomen, leading to abdominal pain.\n14. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n15. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n16. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n17. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n18. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n19. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n20. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n21. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n22. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n23. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n24. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n25. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n26. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n27. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n28. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n29. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n30. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n31. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n32. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n33. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n34. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n35. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n36. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n37. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n38. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n39. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n40. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n41. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n42. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n43. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n44. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n45. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n46. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n47. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n48. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n49. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n50. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n51. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n52. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n53. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n54. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n55. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n56. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n57. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n58. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n59. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n60. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n61. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n62. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n63. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n64. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n65. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n66. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n67. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n68. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n69. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n70. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n71. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n72. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n73. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n74. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n75. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n76. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n77. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n78. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n79. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n80. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n81. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n82. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n83. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n84. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n85. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n86. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n87. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n88. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n89. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n90. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n91. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n92. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n93. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n94. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n95. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n96. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n97. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain.\n98. It can also lead to atherosclerosis in the arteries of the hands, leading to hand pain.\n99. It can also lead to atherosclerosis in the arteries of the feet, leading to foot pain.\n100. It can also lead to atherosclerosis in the arteries of the neck, leading to neck pain."
+        }
+      }
+    ],
+    "created": 1794569698,
+    "model": "/home/admin01/.lmstudio/models/bartowski/Qwen2-VL-2B-Instruct-GGUF/Qwen2-VL-2B-Instruct-Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2265,
+      "prompt_tokens": 67,
+      "total_tokens": 2332,
+      "prompt_tokens_details": {
+        "cached_tokens": 52
+      }
+    },
+    "id": "chatcmpl-lHqpluiLQBomYBbAK6YC4Rrd5nTMA6X9",
+    "timings": {
+      "cache_n": 52,
+      "prompt_n": 15,
+      "prompt_ms": 6.581,
+      "prompt_per_token_ms": 0.43873333333333336,
+      "prompt_per_second": 2279.2888618750944,
+      "predicted_n": 2265,
+      "predicted_ms": 5673.415,
+      "predicted_per_token_ms": 2.5059253533568904,
+      "predicted_per_second": 399.05418517771045
+    }
+  }
+}

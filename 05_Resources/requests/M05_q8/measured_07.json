@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 7,
+  "request_id": "MED_RESOURCE_07",
+  "seconds": 1.0671,
+  "prompt_tokens": 59,
+  "completion_tokens": 123,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how vaccination generates adaptive immune memory."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Vaccination introduces a harmless antigen (live attenuated, inactivated, or subunit) that mimics a pathogen without causing disease, triggering the initial adaptive immune response.\n- Antigen-presenting cells process the vaccine antigen and present it to T cells, activating helper T cells and cytotoxic T cells specific to that antigen.\n- B cells recognizing the antigen differentiate into plasma cells producing antibodies and memory B cells, while T cells generate memory T cells.\n- These long-lived memory cells persist in the body, enabling a rapid and robust immune response upon future exposure to the actual pathogen."
+        }
+      }
+    ],
+    "created": 1794570101,
+    "model": "/home/admin01/.lmstudio/models/UCSC-VLAA/ClinSeek-35B-A3B/ClinSeek-35B-A3B-Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 123,
+      "prompt_tokens": 59,
+      "total_tokens": 182,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ocj7sotIfIDzrxdf4SesugZceUi9eroN",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 59,
+      "prompt_ms": 75.408,
+      "prompt_per_token_ms": 1.2781016949152542,
+      "prompt_per_second": 782.4103543390622,
+      "predicted_n": 123,
+      "predicted_ms": 919.371,
+      "predicted_per_token_ms": 7.535827868852459,
+      "predicted_per_second": 132.69942166981556
+    }
+  }
+}

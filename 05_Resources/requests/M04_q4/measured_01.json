@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 4.7033,
+  "prompt_tokens": 81,
+  "completion_tokens": 159,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q4_K_M.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- HbA1c (glycated hemoglobin) measures the average blood glucose levels over the past 2-3 months by assessing the percentage of hemoglobin molecules in red blood cells that have glucose attached.\n- Red blood cells have a lifespan of about 120 days, so HbA1c provides a cumulative record of glucose exposure during this period, reflecting long-term blood glucose control.\n- Higher blood glucose levels result in more glucose binding to hemoglobin, leading to increased HbA1c levels, while better glucose control results in lower HbA1c values.\n- HbA1c is not affected by daily fluctuations in blood glucose, making it a reliable indicator of overall glycemic control and a key tool for monitoring diabetes management over time."
+        }
+      }
+    ],
+    "created": 1794570010,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q4_K_M.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 159,
+      "prompt_tokens": 81,
+      "total_tokens": 240,
+      "prompt_tokens_details": {
+        "cached_tokens": 80
+      }
+    },
+    "id": "chatcmpl-UV2nOZlzOpWtWSJG5pf7AmFx9ohUdAaM",
+    "timings": {
+      "cache_n": 80,
+      "prompt_n": 1,
+      "prompt_ms": 29.494,
+      "prompt_per_token_ms": 29.494,
+      "prompt_per_second": 33.90520105784228,
+      "predicted_n": 159,
+      "predicted_ms": 4620.621,
+      "predicted_per_token_ms": 29.24443670886076,
+      "predicted_per_second": 34.19453792033582
+    }
+  }
+}

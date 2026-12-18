@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 1,
+  "request_id": "MED_RESOURCE_01",
+  "seconds": 0.4662,
+  "prompt_tokens": 60,
+  "completion_tokens": 86,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.f16.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Explain how HbA1c reflects long-term blood glucose control."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- HbA1c is a long-term average of blood glucose levels over the previous 3 to 6 months.\n- It reflects the average glucose levels over a period, providing a snapshot of overall control.\n- High HbA1c levels indicate poor long-term glucose control.\n- It is a useful tool for monitoring and managing diabetes.\n- Regular monitoring and treatment can help reduce HbA1c levels."
+        }
+      }
+    ],
+    "created": 1794569752,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.f16.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 86,
+      "prompt_tokens": 60,
+      "total_tokens": 146,
+      "prompt_tokens_details": {
+        "cached_tokens": 42
+      }
+    },
+    "id": "chatcmpl-TMWEnngCPs0DSvRxldYUKwVQkikhgtWP",
+    "timings": {
+      "cache_n": 42,
+      "prompt_n": 18,
+      "prompt_ms": 8.875,
+      "prompt_per_token_ms": 0.4930555555555556,
+      "prompt_per_second": 2028.1690140845071,
+      "predicted_n": 86,
+      "predicted_ms": 451.23,
+      "predicted_per_token_ms": 5.308588235294118,
+      "predicted_per_second": 188.37399995567668
+    }
+  }
+}

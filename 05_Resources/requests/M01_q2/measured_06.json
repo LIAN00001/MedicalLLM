@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 6,
+  "request_id": "MED_RESOURCE_06",
+  "seconds": 3.4431,
+  "prompt_tokens": 57,
+  "completion_tokens": 1362,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q2_K.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the major steps in interpreting arterial blood gas results."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "1. Collect arterial blood gas samples\n2. Collect venous blood gas samples\n3. Collect arterial blood gas samples\n4. Collect venous blood gas samples\n5. Collect arterial blood gas samples\n6. Collect venous blood gas samples\n7. Collect arterial blood gas samples\n8. Collect venous blood gas samples\n9. Collect arterial blood gas samples\n10. Collect venous blood gas samples\n11. Collect arterial blood gas samples\n12. Collect venous blood gas samples\n13. Collect arterial blood gas samples\n14. Collect venous blood gas samples\n15. Collect arterial blood gas samples\n16. Collect venous blood gas samples\n17. Collect arterial blood gas samples\n18. Collect venous blood gas samples\n19. Collect arterial blood gas samples\n20. Collect venous blood gas samples\n21. Collect arterial blood gas samples\n22. Collect venous blood gas samples\n23. Collect arterial blood gas samples\n24. Collect venous blood gas samples\n25. Collect arterial blood gas samples\n26. Collect venous blood gas samples\n27. Collect arterial blood gas samples\n28. Collect venous blood gas samples\n29. Collect arterial blood gas samples\n30. Collect venous blood gas samples\n31. Collect arterial blood gas samples\n32. Collect venous blood gas samples\n33. Collect arterial blood gas samples\n34. Collect venous blood gas samples\n35. Collect arterial blood gas samples\n36. Collect venous blood gas samples\n37. Collect arterial blood gas samples\n38. Collect venous blood gas samples\n39. Collect arterial blood gas samples\n40. Collect venous blood gas samples\n41. Collect arterial blood gas samples\n42. Collect venous blood gas samples\n43. Collect arterial blood gas samples\n44. Collect venous blood gas samples\n45. Collect arterial blood gas samples\n46. Collect venous blood gas samples\n47. Collect arterial blood gas samples\n48. Collect venous blood gas samples\n49. Collect arterial blood gas samples\n50. Collect venous blood gas samples\n51. Collect arterial blood gas samples\n52. Collect venous blood gas samples\n53. Collect arterial blood gas samples\n54. Collect venous blood gas samples\n55. Collect arterial blood gas samples\n56. Collect venous blood gas samples\n57. Collect arterial blood gas samples\n58. Collect venous blood gas samples\n59. Collect arterial blood gas samples\n60. Collect venous blood gas samples\n61. Collect arterial blood gas samples\n62. Collect venous blood gas samples\n63. Collect arterial blood gas samples\n64. Collect venous blood gas samples\n65. Collect arterial blood gas samples\n66. Collect venous blood gas samples\n67. Collect arterial blood gas samples\n68. Collect venous blood gas samples\n69. Collect arterial blood gas samples\n70. Collect venous blood gas samples\n71. Collect arterial blood gas samples\n72. Collect venous blood gas samples\n73. Collect arterial blood gas samples\n74. Collect venous blood gas samples\n75. Collect arterial blood gas samples\n76. Collect venous blood gas samples\n77. Collect arterial blood gas samples\n78. Collect venous blood gas samples\n79. Collect arterial blood gas samples\n80. Collect venous blood gas samples\n81. Collect arterial blood gas samples\n82. Collect venous blood gas samples\n83. Collect arterial blood gas samples\n84. Collect venous blood gas samples\n85. Collect arterial blood gas samples\n86. Collect venous blood gas samples\n87. Collect arterial blood gas samples\n88. Collect venous blood gas samples\n89. Collect arterial blood gas samples\n90. Collect venous blood gas samples\n91. Collect arterial blood gas samples\n92. Collect venous blood gas samples\n93. Collect arterial blood gas samples\n94. Collect venous blood gas samples\n95. Collect arterial blood gas samples\n96. Collect venous blood gas samples\n97. Collect arterial blood gas samples\n98. Collect venous blood gas samples\n99. Collect arterial blood gas samples\n100. Collect venous blood gas samples\n101. Collect arterial blood gas samples\n102. Collect venous blood gas samples\n103. Collect arterial blood gas samples\n104. Collect venous blood gas samples\n105. Collect arterial blood gas samples\n106. Collect venous blood gas samples\n107. Collect arterial blood gas samples\n108. Collect venous blood gas samples\n109. Collect arterial blood gas samples\n110. Collect venous blood gas samples\n111. Collect arterial blood gas samples\n112. Collect venous blood gas samples\n113. Collect arterial blood gas samples\n114. Collect venous blood gas samples\n115. Collect arterial blood gas samples\n116. Collect venous blood gas samples\n117. Collect arterial blood gas samples\n118. Collect venous blood gas samples\n119. Collect arterial blood gas samples\n120. Collect venous blood gas samples\n121. Collect arterial blood gas samples\n122. Collect venous blood gas samples\n123. Collect arterial blood gas samples\n124. Collect venous blood gas samples\n125. Collect arterial blood gas samples\n126. Collect venous blood gas samples\n127. Collect arterial blood gas samples\n128. Collect venous blood gas samples\n129. Collect arterial blood gas samples\n130. Collect venous blood gas samples\n131. Collect arterial blood gas samples\n132. Collect venous blood gas samples\n133. Collect arterial blood gas samples\n134. Collect venous blood gas samples\n135. Collect arterial blood gas samples\n136. Collect venous blood gas samples\n137. Collect arterial blood gas samples\n138. Collect venous blood gas samples\n139. Collect arterial blood gas samples\n140. Collect venous blood gas samples"
+        }
+      }
+    ],
+    "created": 1794559061,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedVLM-R1-GGUF/MedVLM-R1.Q2_K.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1362,
+      "prompt_tokens": 57,
+      "total_tokens": 1419,
+      "prompt_tokens_details": {
+        "cached_tokens": 41
+      }
+    },
+    "id": "chatcmpl-xmiuemihcbmbnMIuBCILBVpUwpkDKun2",
+    "timings": {
+      "cache_n": 41,
+      "prompt_n": 16,
+      "prompt_ms": 6.4,
+      "prompt_per_token_ms": 0.4,
+      "prompt_per_second": 2500.0,
+      "predicted_n": 1362,
+      "predicted_ms": 3368.497,
+      "predicted_per_token_ms": 2.475016164584864,
+      "predicted_per_second": 404.0377652110125
+    }
+  }
+}

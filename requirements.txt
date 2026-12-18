@@ -1,0 +1,9 @@
+# The offline reproduction and validation commands use only the Python standard library.
+# Optional imports for the archived evaluation, parsing, statistics and judging scripts.
+# These compatibility ranges are not a lockfile from the original GPU host.
+numpy>=1.26,<3
+pandas>=2.1,<3
+requests>=2.31,<3
+tqdm>=4.66,<5
+scipy>=1.11,<2
+openai>=1.30,<3

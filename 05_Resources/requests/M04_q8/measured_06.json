@@ -1,0 +1,61 @@
+{
+  "type": "measured",
+  "index": 6,
+  "request_id": "MED_RESOURCE_06",
+  "seconds": 7.8784,
+  "prompt_tokens": 78,
+  "completion_tokens": 159,
+  "finish_reason": "stop",
+  "stop_reason": null,
+  "content_nonempty": true,
+  "request": {
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer the following medical education question in English. Provide four concise bullet points, totaling approximately 100 to 140 words. Do not include an introduction or conclusion.\n\nQuestion: Describe the major steps in interpreting arterial blood gas results."
+      }
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 42,
+    "max_tokens": 4096,
+    "stream": false
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "- Assess pH: Determine if the blood is acidic (pH < 7.35) or alkalotic (pH > 7.45), indicating respiratory or metabolic acidosis/alkalosis.\n- Evaluate PaCO₂: Check partial pressure of carbon dioxide; elevated (>45 mmHg) suggests respiratory acidosis, while low (<35 mmHg) indicates respiratory alkalosis.\n- Measure bicarbonate (HCO₃⁻): Elevated levels (>26 mEq/L) point to metabolic alkalosis, while low (<22 mEq/L) indicate metabolic acidosis.\n- Calculate anion gap: Subtract chloride and bicarbonate from sodium; elevated gap (>12 mEq/L) suggests unmeasured anions in metabolic acidosis."
+        }
+      }
+    ],
+    "created": 1794570127,
+    "model": "/home/admin01/.lmstudio/models/mradermacher/MedResearcher-R1-32B-GGUF/MedResearcher-R1-32B.Q8_0.gguf",
+    "system_fingerprint": "b1-f95b0d9",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 159,
+      "prompt_tokens": 78,
+      "total_tokens": 237,
+      "prompt_tokens_details": {
+        "cached_tokens": 62
+      }
+    },
+    "id": "chatcmpl-Zvuoj5aDHo7KbttdXJo8zmWncupr1byo",
+    "timings": {
+      "cache_n": 62,
+      "prompt_n": 16,
+      "prompt_ms": 64.473,
+      "prompt_per_token_ms": 4.0295625,
+      "prompt_per_second": 248.16589890341695,
+      "predicted_n": 159,
+      "predicted_ms": 7770.213,
+      "predicted_per_token_ms": 49.17856329113924,
+      "predicted_per_second": 20.334062914362836
+    }
+  }
+}

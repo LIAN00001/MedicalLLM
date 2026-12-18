@@ -1,0 +1,33 @@
+{
+  "settings": [
+    {
+      "config": "G02/q4",
+      "method": "GPTQ",
+      "bits": 4,
+      "group_size": 128,
+      "sym": true,
+      "desc_act": false,
+      "basis": "Local GPTQ configuration matched",
+      "tool_metadata": [
+        "gptq"
+      ],
+      "calibration_metadata": []
+    },
+    {
+      "config": "G02/q8",
+      "method": "GPTQ",
+      "bits": 8,
+      "group_size": 128,
+      "sym": true,
+      "desc_act": false,
+      "basis": "Local GPTQ configuration matched",
+      "tool_metadata": [
+        "gptq"
+      ],
+      "calibration_metadata": []
+    }
+  ],
+  "source": "No unique attributable source",
+  "calibration": "No inferred calibration corpus is treated as verified.",
+  "historical_execution": "UNCONFIRMED"
+}
